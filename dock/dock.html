@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build Inspector</title>
+<link rel="stylesheet" href="dock.css">
+</head>
+<body>
+<header>
+  <span id="light" class="off"></span>
+  <div>
+    <strong id="status" role="status">Connecting...</strong>
+    <span id="detail"></span>
+    <span id="twitch"></span>
+  </div>
+</header>
+<button id="connect" hidden>Connect with Twitch</button>
+
+<main id="main" hidden>
+  <h2>What it sees</h2>
+  <img id="bar" alt="Your item bar, cut out of the OBS picture">
+
+  <h2><span id="count">0</span> items recognised</h2>
+  <div id="slots"></div>
+  <p id="hint">Hover over an item to check it. The number is how sure it is.</p>
+  <section id="card" hidden></section>
+
+  <h2>Changes</h2>
+  <ol id="changes"></ol>
+  <p id="noChanges">Nothing yet. Bought and sold items appear here.</p>
+</main>
+
+<footer id="timing"></footer>
+<script src="dock.js"></script>
+</body>
+</html>

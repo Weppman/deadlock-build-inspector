@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twitch extension simulator</title>
+<link rel="stylesheet" href="/simulator/simulator.css">
+</head>
+<body>
+<h1>Twitch extension simulator</h1>
+<div class="controls">
+  <label>Player size
+    <select id="size">
+      <option value="1600x900">Large (1600 x 900)</option>
+      <option value="1280x720" selected>Theatre (1280 x 720)</option>
+      <option value="960x540">Normal (960 x 540)</option>
+      <option value="640x360">Small (640 x 360)</option>
+      <option value="1000x720">With black bars (1000 x 720)</option>
+    </select>
+  </label>
+  <label>Stream delay <input id="latency" type="number" min="0" max="30" value="3"> seconds</label>
+  <button data-scene="match1">All items ready</button>
+  <button data-scene="match2">On cooldown</button>
+  <button data-scene="sold">Sell the last item</button>
+  <button data-scene="none">Hide the item bar</button>
+  <span id="state"></span>
+</div>
+<div id="player">
+  <img id="picture" src="/test_data/match1.png" alt="The stream">
+  <iframe id="extension" src="/extension/viewer.html" title="Extension"></iframe>
+  <div id="bar"><span>&#9654;</span><span>LIVE</span><span class="right">1080p60</span></div>
+</div>
+<p>The dark bar at the bottom stands in for Twitch's own controls. It covers the extension, like on Twitch.</p>
+<script src="/simulator/simulator.js"></script>
+</body>
+</html>

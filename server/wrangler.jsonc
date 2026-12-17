@@ -1,0 +1,17 @@
+// What Cloudflare needs to know. setup.py fills in the empty values. None of these is secret:
+// the two secrets (EXTENSION_KEY and LOGIN_SECRET) are stored by Cloudflare only.
+{
+  "name": "build-inspector",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "vars": {
+    "EXTENSION_CLIENT_ID": "sqjcyslys4d9v7q8juwpw0tb6c4w3b",
+    "EXTENSION_OWNER_ID": "153714290",
+    "LOGIN_CLIENT_ID": "d6rs92k3yrfg51ace98763huccu7lb"
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "build-inspector", "database_id": "6ed37682-9d60-4639-a234-60cf67993695" }
+  ]
+}

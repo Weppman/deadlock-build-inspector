@@ -1,0 +1,51 @@
+*{box-sizing:border-box}
+:root{
+  --cream:#fff0d3; --fog:#c3cec1; --gold:#e0b778; --mint:#93f3c4; --rail:#efdaac34;
+  --ink:#0c1918; --ink2:#152725;
+  --headline:Arpona,'Book Antiqua',Georgia,serif;
+  --body:'Segoe UI',Arial,sans-serif;
+  font:14px/1.4 var(--body);color:var(--cream)
+}
+body,h1,h2,h3,dl,dd,dt,p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit;color-scheme:dark}
+.brand img,.mast img,#launch img{mix-blend-mode:screen}
+button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+button:disabled{cursor:default;opacity:.6}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--mint);outline-offset:1px}
+[hidden]{display:none!important}
+svg{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.icon{display:block;width:100%;height:100%;object-fit:cover}
+.Weapon{--tone:#93401c;--light:#ffc679;--rim:#e49630}
+.Spirit{--tone:#553379;--light:#e4c1ff;--rim:#cb8cec}
+.Vitality{--tone:#16503e;--light:#94edbc;--rim:#97c947}
+.smallcaps{font-weight:750;letter-spacing:.13em;font-size:.76em;text-transform:uppercase}
+.paper{
+  border:1px solid #e2c49089; box-shadow:0 5px 23px #0008,0 1px 0 #0008,inset 0 0 0 2px #0002;
+  background:linear-gradient(128deg,#1b2f2bfa,#0b1918fc 77%); border-radius:5px;overflow:hidden
+}
+.mast{display:flex;align-items:center;gap:.62em;padding:.86em 1em .8em;background:linear-gradient(to right,#23423877,transparent)}
+.mast img,#launch img{width:1.75em;height:1.75em;object-fit:contain}
+h1,h2{font:700 1.53em/1.12 var(--headline);letter-spacing:-.035em;text-wrap:balance}
+.cross{position:relative;flex:none;width:2em;height:2em;background:#070e0e38;border-radius:50%;margin-left:auto;color:#fff0d3d6}
+.cross:before,.cross:after{position:absolute;content:'';width:52%;height:1.5px;left:24%;top:48%;background:currentColor;transform:rotate(45deg)}
+.cross:after{transform:rotate(-45deg)}
+.cross:hover{color:white;background:#0006}
+.finder{display:flex;align-items:center;color:var(--fog);padding:0 .68em;gap:.54em;border:1px solid #ecddbd38;background:#04100f99;border-radius:3px}
+.finder:focus-within{border-color:var(--mint)}
+.finder input{border:0;outline:none;background:none;min-width:0;width:100%;color:var(--cream);padding:.56em 0;font-size:16px}
+.finder input::placeholder{color:#a2b4aa}
+.finder input:focus-visible{outline:none}
+#rack,.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.37em}
+.tile{
+  display:block;position:relative;aspect-ratio:1;min-width:0;background:#02080777;border:1px solid var(--rail);border-radius:3px;overflow:hidden
+}
+.tile .corner{
+  color:#101a15;position:absolute;inset:0 0 auto auto;background:var(--rim);font-size:.68em;
+  line-height:1.15;font-weight:800;min-width:1.6em;padding:.15em .16em;text-align:center;border-bottom-left-radius:3px
+}
+.tile:hover:not(:disabled),.tile.active,.tile[aria-pressed=true]{border-color:var(--mint);outline:1px solid var(--mint);outline-offset:0;box-shadow:0 0 8px #6affe749}
+.tile .empty{color:#b8c3ad7a;font-size:.82em;font-weight:600}
+*{scrollbar-width:thin;scrollbar-color:#acc2a562 transparent}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-thumb{background:#acc2a562}
+

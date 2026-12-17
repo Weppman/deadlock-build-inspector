@@ -1,0 +1,60 @@
+# Makes a release by itself when you push a version tag, for example v1.0.1:
+#   1. builds the installer   2. tests it on a real Windows PC   3. puts it on the Releases page
+# "Run workflow" on the Actions page does 1 and 2 only. The installer is then under Artifacts.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Check that the tag is the version in plugin/version.txt
+        if: github.ref_type == 'tag'
+        run: test "$GITHUB_REF_NAME" = "v$(cat plugin/version.txt)"
+      - run: sudo apt-get update && sudo apt-get install -y gcc-mingw-w64-x86-64 nsis
+      - run: python plugin/build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: installer
+          path: dist/*.exe
+          if-no-files-found: error
+
+  test:
+    needs: build
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: installer
+          path: dist
+      - name: Install it and run the item reader
+        shell: pwsh
+        run: ./plugin/test_installer.ps1
+
+  release:
+    needs: test
+    if: github.ref_type == 'tag'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: installer
+          path: dist
+      - run: gh release create "$GITHUB_REF_NAME" dist/*.exe --title "Build Inspector ${GITHUB_REF_NAME#v}" --notes-file plugin/release-notes.md
+        env:
+          GH_TOKEN: ${{ github.token }}

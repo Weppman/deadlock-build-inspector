@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build Inspector · Broadcaster</title>
+  <script src="https://extension-files.twitch.tv/helper/v1/twitch-ext.min.js"></script>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <main>
+    <div class="mast">
+      <img src="eye.webp" alt="">
+      <h1>Build Inspector</h1>
+      <span class="smallcaps" id="badge">Offline</span>
+    </div>
+    <section id="intro" hidden>
+      <p>Activate the video overlay to give viewers a searchable item shop. Open the live dashboard panel while streaming to share your equipped items.</p>
+      <p>With the OBS program, your items are sent by themselves: press Connect with Twitch in its sidebar. (Your channel ID is <b id="channel"></b>.)</p>
+      <p>Without it, use the default HUD in a 16:9 game window. Choose window capture, import a screenshot or fill the slots below. Leave the panel open while sharing. Only item IDs, slot offsets and timing are sent.</p>
+    </section>
+    <div class="tools">
+      <button id="capture" class="action">Capture window</button>
+      <button id="choose" class="action">Load screenshot</button>
+      <input type="file" id="file" accept="image/webp,image/png,image/jpeg" hidden>
+    </div>
+    <button class="action" id="popup">Open capture window &#8599;</button>
+    <p id="feedback" role="status">Select any slot to edit. You can also paste a screenshot.</p>
+    <div id="summary"><h2>Inventory</h2><span id="count"></span></div>
+    <div class="grid" id="grid"></div>
+    <div class="line">
+      <button class="action" id="reset">Clear draft</button>
+      <button class="action" id="stop" hidden>Stop sharing</button>
+      <button class="action primary" id="publish" disabled>Share build</button>
+    </div>
+    <div id="edit" hidden>
+      <div class="line"><h3 id="editing"></h3><button id="remove">Remove</button><button class="cross" id="cancel" aria-label="Close editor"></button></div>
+      <label class="finder"><input type="search" id="lookup" placeholder="Find an item" autocomplete="off" aria-label="Find an item" spellcheck="false"></label>
+      <div id="matches"></div>
+    </div>
+    <p class="note" id="help">Keep this panel open. Choose a 16:9 window with the default HUD. Capture shares detected items automatically. Screenshots and edits stay private until you share the build.</p>
+    <p class="note" id="auth">Waiting for broadcaster access…</p>
+  </main>
+  <script src="items.js"></script>
+  <script src="common.js"></script>
+  <script src="vision.js"></script>
+  <script src="templates.js"></script>
+  <script src="scanner.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,938 @@
+[
+  {
+    "name": "Close Quarters",
+    "source": "https://cdn.deadlock.wiki/Close_Quarters.png",
+    "wiki": "https://deadlock.wiki/Close_Quarters",
+    "sha256": "bdaa91e84a9d2b07ad90c09e06e76663be118e6e980495f3fc217a27fd3a01c3"
+  },
+  {
+    "name": "Extended Magazine",
+    "source": "https://cdn.deadlock.wiki/Extended_Magazine.png",
+    "wiki": "https://deadlock.wiki/Extended_Magazine",
+    "sha256": "484b199fc00c5fb588832e0cb7d6d0ef35645a8e30af96579b5a2b87230c11ea"
+  },
+  {
+    "name": "Headshot Booster",
+    "source": "https://cdn.deadlock.wiki/Headshot_Booster.png",
+    "wiki": "https://deadlock.wiki/Headshot_Booster",
+    "sha256": "b8152a4761e873a2b70d6c1e49f9e633a22a00a7444d910be25c49cde5156433"
+  },
+  {
+    "name": "High-Velocity Rounds",
+    "source": "https://cdn.deadlock.wiki/High-Velocity_Rounds.png",
+    "wiki": "https://deadlock.wiki/High-Velocity_Rounds",
+    "sha256": "0e44a73ebf4e2a54547b9c34b29e9e3710eca21b160420cc4197aa5e3c5aa7a1"
+  },
+  {
+    "name": "Monster Rounds",
+    "source": "https://cdn.deadlock.wiki/Monster_Rounds.png",
+    "wiki": "https://deadlock.wiki/Monster_Rounds",
+    "sha256": "98b33ac7ae287f3c4820465ad25d87c571ad817d6e9f373b5fbaffc68f04369a"
+  },
+  {
+    "name": "Rapid Rounds",
+    "source": "https://cdn.deadlock.wiki/Rapid_Rounds.png",
+    "wiki": "https://deadlock.wiki/Rapid_Rounds",
+    "sha256": "acba54e8c128d307faa53b3364a5d86d097ed386fa134ec155e2f8801172f7a7"
+  },
+  {
+    "name": "Restorative Shot",
+    "source": "https://cdn.deadlock.wiki/Restorative_Shot.png",
+    "wiki": "https://deadlock.wiki/Restorative_Shot",
+    "sha256": "87cba19bb790fc82a6108808c801942a02bbf175a428b8283f8c05e518bf3310"
+  },
+  {
+    "name": "Active Reload",
+    "source": "https://cdn.deadlock.wiki/Active_Reload.png",
+    "wiki": "https://deadlock.wiki/Active_Reload",
+    "sha256": "800abbaa013ea835ad5c84622d39f10c56aa96060170bf10ac297dd412e89183"
+  },
+  {
+    "name": "Fleetfoot",
+    "source": "https://cdn.deadlock.wiki/Fleetfoot.png",
+    "wiki": "https://deadlock.wiki/Fleetfoot",
+    "sha256": "d6016f5b577617d2089b420dcca8c830409caf3aee3e7bf867af64a685ed918d"
+  },
+  {
+    "name": "Intensifying Magazine",
+    "source": "https://cdn.deadlock.wiki/Intensifying_Magazine.png",
+    "wiki": "https://deadlock.wiki/Intensifying_Magazine",
+    "sha256": "26fa6e7d5b358083f4513dd57a381dc92b5edd9c6147293ffa48e7afd82b9845"
+  },
+  {
+    "name": "Kinetic Dash",
+    "source": "https://cdn.deadlock.wiki/Kinetic_Dash.png",
+    "wiki": "https://deadlock.wiki/Kinetic_Dash",
+    "sha256": "a3da9bdcccfebff60df2e71d51e0c3d3184d4b172fc8259a468bb1ee18dcfc37"
+  },
+  {
+    "name": "Long Range",
+    "source": "https://cdn.deadlock.wiki/Long_Range.png",
+    "wiki": "https://deadlock.wiki/Long_Range",
+    "sha256": "9a841ef551df069c568f51507a31a9cbb004e5242515d28ad441794c8f00846a"
+  },
+  {
+    "name": "Melee Charge",
+    "source": "https://cdn.deadlock.wiki/Melee_Charge.png",
+    "wiki": "https://deadlock.wiki/Melee_Charge",
+    "sha256": "5cdf4f786dc814c0418e4a72385be8c7f19d9492789c2c72831b3f6426407ccd"
+  },
+  {
+    "name": "Mystic Shot",
+    "source": "https://cdn.deadlock.wiki/Mystic_Shot.png",
+    "wiki": "https://deadlock.wiki/Mystic_Shot",
+    "sha256": "336d2ab825d487acc0f0e77a26b7a441a7a224725b454a900ab8a83f396be7cb"
+  },
+  {
+    "name": "Opening Rounds",
+    "source": "https://cdn.deadlock.wiki/Opening_Rounds.png",
+    "wiki": "https://deadlock.wiki/Opening_Rounds",
+    "sha256": "fb0bc0f51fa8b79af37afc2042e8b8946fdeca675881aa999e3d379cf58f39d3"
+  },
+  {
+    "name": "Recharging Rush",
+    "source": "https://cdn.deadlock.wiki/Recharging_Rush.png",
+    "wiki": "https://deadlock.wiki/Recharging_Rush",
+    "sha256": "5307f2ad03fffee949b73d20b09d54bc1ffdf79d16cb96bf04fc16e04e0892f1"
+  },
+  {
+    "name": "Slowing Bullets",
+    "source": "https://cdn.deadlock.wiki/Slowing_Bullets.png",
+    "wiki": "https://deadlock.wiki/Slowing_Bullets",
+    "sha256": "bf0fa87d2b48f8a9904b289f5af8f8134d6e420ec74c9fc4d8602d344c01f4b0"
+  },
+  {
+    "name": "Spirit Shredder",
+    "source": "https://cdn.deadlock.wiki/Spirit_Shredder.png",
+    "wiki": "https://deadlock.wiki/Spirit_Shredder",
+    "sha256": "e9ab5c586273c391abacff7b2c862503ac3fc5afe04c1c8c5aa9ca1ca99bbb7f"
+  },
+  {
+    "name": "Split Shot",
+    "source": "https://cdn.deadlock.wiki/Split_Shot.png",
+    "wiki": "https://deadlock.wiki/Split_Shot",
+    "sha256": "3c51a11e1c96dfdd325d5978b31f892a4833f1e0c085ce9d24d9776e8d64b480"
+  },
+  {
+    "name": "Stalker",
+    "source": "https://cdn.deadlock.wiki/Stalker.png",
+    "wiki": "https://deadlock.wiki/Stalker",
+    "sha256": "49d0a2553b202b0f9fc5538f3c46bd126b4bf13f634ec214d13e1816dc66bec0"
+  },
+  {
+    "name": "Swift Striker",
+    "source": "https://cdn.deadlock.wiki/Swift_Striker.png",
+    "wiki": "https://deadlock.wiki/Swift_Striker",
+    "sha256": "8968e574accf4ed7e87869a07ecf855586afa42bfc8f8d7f721c0af3bcd73398"
+  },
+  {
+    "name": "Titanic Magazine",
+    "source": "https://cdn.deadlock.wiki/Titanic_Magazine.png",
+    "wiki": "https://deadlock.wiki/Titanic_Magazine",
+    "sha256": "29e784d2aed3f69247777c639ce30e781874f8f8534de8c438af60741566a903"
+  },
+  {
+    "name": "Weakening Headshot",
+    "source": "https://cdn.deadlock.wiki/Weakening_Headshot.png",
+    "wiki": "https://deadlock.wiki/Weakening_Headshot",
+    "sha256": "a81ed08dbc663a896eeb643d4240b7afb1b4c689fa25b97391a73b6c950242a1"
+  },
+  {
+    "name": "Alchemical Fire",
+    "source": "https://cdn.deadlock.wiki/Alchemical_Fire.png",
+    "wiki": "https://deadlock.wiki/Alchemical_Fire",
+    "sha256": "077b5d7b61ba95e502913cf76f0a148fa243aaf731a597d4f7a95e959cec57b4"
+  },
+  {
+    "name": "Ballistic Enchantment",
+    "source": "https://cdn.deadlock.wiki/Ballistic_Enchantment.png",
+    "wiki": "https://deadlock.wiki/Ballistic_Enchantment",
+    "sha256": "9d50f01293a2a56b4fe95f03aa5531ccad8ec1360d1941d28978ed24bd1c276c"
+  },
+  {
+    "name": "Berserker",
+    "source": "https://cdn.deadlock.wiki/Berserker.png",
+    "wiki": "https://deadlock.wiki/Berserker",
+    "sha256": "f992045e9ae0526397288099e043dd167a43008ef4c94728dbc5de4c13eaf7d6"
+  },
+  {
+    "name": "Blood Tribute",
+    "source": "https://cdn.deadlock.wiki/Blood_Tribute.png",
+    "wiki": "https://deadlock.wiki/Blood_Tribute",
+    "sha256": "703beec7111240244e836a8fba9c05b16877ce65518b261f01a525d22113d43a"
+  },
+  {
+    "name": "Burst Fire",
+    "source": "https://cdn.deadlock.wiki/Burst_Fire.png",
+    "wiki": "https://deadlock.wiki/Burst_Fire",
+    "sha256": "e0f615d5f4d51789d18ca8cc177ddeb47781b8c877225cdfc34cd7ff9fbdfddf"
+  },
+  {
+    "name": "Cultist Sacrifice",
+    "source": "https://cdn.deadlock.wiki/Cultist_Sacrifice.png",
+    "wiki": "https://deadlock.wiki/Cultist_Sacrifice",
+    "sha256": "f69ce744aedb9e24339b0ccb1a313a346f0e062dff6375ab16ff8cf095c9b009"
+  },
+  {
+    "name": "Escalating Resilience",
+    "source": "https://cdn.deadlock.wiki/Escalating_Resilience.png",
+    "wiki": "https://deadlock.wiki/Escalating_Resilience",
+    "sha256": "80512a5d4c319deabb02ae8ec1893fed863b0cc52b2c1facf448106c803591ad"
+  },
+  {
+    "name": "Express Shot",
+    "source": "https://cdn.deadlock.wiki/Express_Shot.png",
+    "wiki": "https://deadlock.wiki/Express_Shot",
+    "sha256": "e95fc851934d0ffbab1dc17d887efc53f0b038ccb6c32bd5adeb01c22325406a"
+  },
+  {
+    "name": "Headhunter",
+    "source": "https://cdn.deadlock.wiki/Headhunter.png",
+    "wiki": "https://deadlock.wiki/Headhunter",
+    "sha256": "0383aab8d0a7e246c8e6c9b9abc7ebeed4c7b3aa573d6cfa2cd050de66f6413b"
+  },
+  {
+    "name": "Heroic Aura",
+    "source": "https://cdn.deadlock.wiki/Heroic_Aura.png",
+    "wiki": "https://deadlock.wiki/Heroic_Aura",
+    "sha256": "770cb358a785e8ae9cca103596a2ee36f149877d3acd15496a6b0a4e7193d5e3"
+  },
+  {
+    "name": "Hollow Point",
+    "source": "https://cdn.deadlock.wiki/Hollow_Point.png",
+    "wiki": "https://deadlock.wiki/Hollow_Point",
+    "sha256": "17157464fa2c5629c3bdc4475f1a26c069f29764129c72cd2a19a3b291f63611"
+  },
+  {
+    "name": "Hunter's Aura",
+    "source": "https://cdn.deadlock.wiki/Hunter's_Aura.png",
+    "wiki": "https://deadlock.wiki/Hunter%27s_Aura",
+    "sha256": "45dc63343cbcfdb4376a7a102d499583961fa504b67c6c15380d356c76f10cf6"
+  },
+  {
+    "name": "Point Blank",
+    "source": "https://cdn.deadlock.wiki/Point_Blank.png",
+    "wiki": "https://deadlock.wiki/Point_Blank",
+    "sha256": "339e863b8f20c7563a77e299f8037b673017435ab25e6f7b6e05a1f62681f08e"
+  },
+  {
+    "name": "Shadow Weave",
+    "source": "https://cdn.deadlock.wiki/Shadow_Weave.png",
+    "wiki": "https://deadlock.wiki/Shadow_Weave",
+    "sha256": "3d17eead9bd0701d1945047fe18e1af81bb1053dd6e50efc8e8156ba0e7aa3c5"
+  },
+  {
+    "name": "Sharpshooter",
+    "source": "https://cdn.deadlock.wiki/Sharpshooter.png",
+    "wiki": "https://deadlock.wiki/Sharpshooter",
+    "sha256": "42e0b3355b5c532a207cb7eeb99f47dd34e1a07f3f4578dd491a50312ae7237d"
+  },
+  {
+    "name": "Spirit Rend",
+    "source": "https://cdn.deadlock.wiki/Spirit_Rend.png",
+    "wiki": "https://deadlock.wiki/Spirit_Rend",
+    "sha256": "b9d7cd76ce2dd2aedadc1f2f27a0dae408b156b484f5540cf1266959b9055769"
+  },
+  {
+    "name": "Tesla Bullets",
+    "source": "https://cdn.deadlock.wiki/Tesla_Bullets.png",
+    "wiki": "https://deadlock.wiki/Tesla_Bullets",
+    "sha256": "048c53a56aba66b9ec9dc523455557e1ddc115e7e2ad4c5ce16110f43c61c5a2"
+  },
+  {
+    "name": "Toxic Bullets",
+    "source": "https://cdn.deadlock.wiki/Toxic_Bullets.png",
+    "wiki": "https://deadlock.wiki/Toxic_Bullets",
+    "sha256": "2a8f000af062b6da8dedc4fb748179826553484d5407abeb313953b6ed44a1da"
+  },
+  {
+    "name": "Weighted Shots",
+    "source": "https://cdn.deadlock.wiki/Weighted_Shots.png",
+    "wiki": "https://deadlock.wiki/Weighted_Shots",
+    "sha256": "41fe8dc6b53545177fa244e9be88fd9a340d78b23583768ee5ea3030cfd489a6"
+  },
+  {
+    "name": "Armor Piercer",
+    "source": "https://cdn.deadlock.wiki/Armor_Piercer.png",
+    "wiki": "https://deadlock.wiki/Armor_Piercer",
+    "sha256": "20c94ce78cc263259fbcd0af43a364554a8a40d4026b98de0a0cd9d8c2d55461"
+  },
+  {
+    "name": "Capacitor",
+    "source": "https://cdn.deadlock.wiki/Capacitor.png",
+    "wiki": "https://deadlock.wiki/Capacitor",
+    "sha256": "ec97eb379f402760de07894cdda66aaeac02919cb4ca262af7e9684d30fb13ac"
+  },
+  {
+    "name": "Crippling Headshot",
+    "source": "https://cdn.deadlock.wiki/Crippling_Headshot.png",
+    "wiki": "https://deadlock.wiki/Crippling_Headshot",
+    "sha256": "f99c8cbb4f197df5038647a52b09af3f7b450087239ac81fa2d0f508085d4c5e"
+  },
+  {
+    "name": "Crushing Fists",
+    "source": "https://cdn.deadlock.wiki/Crushing_Fists.png",
+    "wiki": "https://deadlock.wiki/Crushing_Fists",
+    "sha256": "ef64ac72cb0c6967485c638b91d4a511cd0d1bda0ba473e20718bc26e5923083"
+  },
+  {
+    "name": "Frenzy",
+    "source": "https://cdn.deadlock.wiki/Frenzy.png",
+    "wiki": "https://deadlock.wiki/Frenzy",
+    "sha256": "951006f9a3576599bcba0f942916cc570719d1eba3b08f8f3ac1b0bb48f6555e"
+  },
+  {
+    "name": "Glass Cannon",
+    "source": "https://cdn.deadlock.wiki/Glass_Cannon.png",
+    "wiki": "https://deadlock.wiki/Glass_Cannon",
+    "sha256": "695e9d10e1115d1779d768ac8018048a01002f5ad590144aa32e30aa6cd01951"
+  },
+  {
+    "name": "Lucky Shot",
+    "source": "https://cdn.deadlock.wiki/Lucky_Shot.png",
+    "wiki": "https://deadlock.wiki/Lucky_Shot",
+    "sha256": "f02f6142bbb068579b0c762ad5b943638a558f02709130c669143273a79daa95"
+  },
+  {
+    "name": "Ricochet",
+    "source": "https://cdn.deadlock.wiki/Ricochet.png",
+    "wiki": "https://deadlock.wiki/Ricochet",
+    "sha256": "07aef6279e49fe664f00d8461f7b4d265f0f7a17990ec6742aa86170a574c2d3"
+  },
+  {
+    "name": "Silencer",
+    "source": "https://cdn.deadlock.wiki/Silencer.png",
+    "wiki": "https://deadlock.wiki/Silencer",
+    "sha256": "5c695d6ed010e1cad66c4b10bbedb17ea3c7db15c20572e0f5cab3b52b31b833"
+  },
+  {
+    "name": "Spellslinger",
+    "source": "https://cdn.deadlock.wiki/Spellslinger.png",
+    "wiki": "https://deadlock.wiki/Spellslinger",
+    "sha256": "e08dfc76b484b1339080e470b6887f21932384bbb6373b263ada00f10597ec2d"
+  },
+  {
+    "name": "Spiritual Overflow",
+    "source": "https://cdn.deadlock.wiki/Spiritual_Overflow.png",
+    "wiki": "https://deadlock.wiki/Spiritual_Overflow",
+    "sha256": "c7fc024e270e193fda47022f42aef2ed033c9679575d64b901a377e538a8eea1"
+  },
+  {
+    "name": "Extra Charge",
+    "source": "https://cdn.deadlock.wiki/Extra_Charge.png",
+    "wiki": "https://deadlock.wiki/Extra_Charge",
+    "sha256": "7fde85ffc449dfda7be946085dad08f2d87bd429c9cbdcd534312db431b703e8"
+  },
+  {
+    "name": "Extra Spirit",
+    "source": "https://cdn.deadlock.wiki/Extra_Spirit.png",
+    "wiki": "https://deadlock.wiki/Extra_Spirit",
+    "sha256": "808d20fc1800ba3dfe4851d81d5510d9f5d5ba74029a4a5da952537c1cdf9923"
+  },
+  {
+    "name": "Golden Goose Egg",
+    "source": "https://cdn.deadlock.wiki/Golden_Goose_Egg.png",
+    "wiki": "https://deadlock.wiki/Golden_Goose_Egg",
+    "sha256": "8d32bb8eab1de14ed230024e2d9595c8052ced43a1ad748cb92f6b904f13ba93"
+  },
+  {
+    "name": "Mystic Burst",
+    "source": "https://cdn.deadlock.wiki/Mystic_Burst.png",
+    "wiki": "https://deadlock.wiki/Mystic_Burst",
+    "sha256": "2164763b220dd893067267de7feb24d37e5731d836a21a39a81f01efd52b7ce0"
+  },
+  {
+    "name": "Mystic Expansion",
+    "source": "https://cdn.deadlock.wiki/Mystic_Expansion.png",
+    "wiki": "https://deadlock.wiki/Mystic_Expansion",
+    "sha256": "7913a7e6f0cd1431264b8cdafe27ecfc65b28d4352e9abf5076c2c3ed39e22cd"
+  },
+  {
+    "name": "Mystic Regeneration",
+    "source": "https://cdn.deadlock.wiki/Mystic_Regeneration.png",
+    "wiki": "https://deadlock.wiki/Mystic_Regeneration",
+    "sha256": "51c76c84bc1f49171239ed72bc1f393d556b717ac7c6e6a5ab2d7ef4dace148d"
+  },
+  {
+    "name": "Rusted Barrel",
+    "source": "https://cdn.deadlock.wiki/Rusted_Barrel.png",
+    "wiki": "https://deadlock.wiki/Rusted_Barrel",
+    "sha256": "196b58955119c65c811df0772bdbbdb9a294c9f87220d56573ac6e98a114fcd6"
+  },
+  {
+    "name": "Spirit Strike",
+    "source": "https://cdn.deadlock.wiki/Spirit_Strike.png",
+    "wiki": "https://deadlock.wiki/Spirit_Strike",
+    "sha256": "9b1ccb6edb95888e73cbb483bda18326c5185d0b67289e12133472f0b1d816e7"
+  },
+  {
+    "name": "Arcane Surge",
+    "source": "https://cdn.deadlock.wiki/Arcane_Surge.png",
+    "wiki": "https://deadlock.wiki/Arcane_Surge",
+    "sha256": "34ac4bf0b82b403189a4701ac39f59094bda59db6c49f5bc63f700158733c125"
+  },
+  {
+    "name": "Bullet Resist Shredder",
+    "source": "https://cdn.deadlock.wiki/Bullet_Resist_Shredder.png",
+    "wiki": "https://deadlock.wiki/Bullet_Resist_Shredder",
+    "sha256": "941b90237b019e0c0f8bc3ac3da54cb9417b544ba255376da2b4bacc7790a302"
+  },
+  {
+    "name": "Cold Front",
+    "source": "https://cdn.deadlock.wiki/Cold_Front.png",
+    "wiki": "https://deadlock.wiki/Cold_Front",
+    "sha256": "d997505e0c7af587ee33e72435eb7c78c7fc096b27dbb80a484224c83249fb80"
+  },
+  {
+    "name": "Compress Cooldown",
+    "source": "https://cdn.deadlock.wiki/Compress_Cooldown.png",
+    "wiki": "https://deadlock.wiki/Compress_Cooldown",
+    "sha256": "7b1d6df4286d9600c9a4f2cb591479894b6edd3091433ae408fb7ca84d5e62bc"
+  },
+  {
+    "name": "Duration Extender",
+    "source": "https://cdn.deadlock.wiki/Duration_Extender.png",
+    "wiki": "https://deadlock.wiki/Duration_Extender",
+    "sha256": "cfbe01c8c50d1622ee2337a9ffeac8a6d225183a62cffed707dc9affe639726f"
+  },
+  {
+    "name": "Improved Spirit",
+    "source": "https://cdn.deadlock.wiki/Improved_Spirit.png",
+    "wiki": "https://deadlock.wiki/Improved_Spirit",
+    "sha256": "192ea4ac160220485b0e1ac2b4f0d6204f8d812186cea1e7d04ca9af05deb589"
+  },
+  {
+    "name": "Mystic Slow",
+    "source": "https://cdn.deadlock.wiki/Mystic_Slow.png",
+    "wiki": "https://deadlock.wiki/Mystic_Slow",
+    "sha256": "038490c2a3a911dd0d874f418161102461fd1eecfad0c187bab3fb214f77d555"
+  },
+  {
+    "name": "Mystic Vulnerability",
+    "source": "https://cdn.deadlock.wiki/Mystic_Vulnerability.png",
+    "wiki": "https://deadlock.wiki/Mystic_Vulnerability",
+    "sha256": "c1a09887300f8e9cea10018328aeaa445324dc74f1db8638ec6300440844f46d"
+  },
+  {
+    "name": "Quicksilver Reload",
+    "source": "https://cdn.deadlock.wiki/Quicksilver_Reload.png",
+    "wiki": "https://deadlock.wiki/Quicksilver_Reload",
+    "sha256": "3e862ff893f70a8a46cc0b2e35d7ee4ab1602e2450b5377a8afdfdcbc5626925"
+  },
+  {
+    "name": "Slowing Hex",
+    "source": "https://cdn.deadlock.wiki/Slowing_Hex.png",
+    "wiki": "https://deadlock.wiki/Slowing_Hex",
+    "sha256": "911b8106c93c51688ddefbf47d945b8b7dfc4e1d942147bc5e50b26fe55023b9"
+  },
+  {
+    "name": "Spirit Sap",
+    "source": "https://cdn.deadlock.wiki/Spirit_Sap.png",
+    "wiki": "https://deadlock.wiki/Spirit_Sap",
+    "sha256": "c017c528b37e4ac24b4c5d4c2973ccc350bfa5c6a0f9ee3940c16eb074199134"
+  },
+  {
+    "name": "Suppressor",
+    "source": "https://cdn.deadlock.wiki/Suppressor.png",
+    "wiki": "https://deadlock.wiki/Suppressor",
+    "sha256": "4ef598ee1ff570be6739db5e13a4dde8c3eac0d49abfdd58ff6e4a621d68c1da"
+  },
+  {
+    "name": "Decay",
+    "source": "https://cdn.deadlock.wiki/Decay.png",
+    "wiki": "https://deadlock.wiki/Decay",
+    "sha256": "a5aee9cca4a3962311ac717fc9f93e8c767706d10f47157bf0a11f7a49d13dd6"
+  },
+  {
+    "name": "Disarming Hex",
+    "source": "https://cdn.deadlock.wiki/Disarming_Hex.png",
+    "wiki": "https://deadlock.wiki/Disarming_Hex",
+    "sha256": "8886cb803530300110f5795a3b64a1e1ee47e4cd307e696b7faac789f192071e"
+  },
+  {
+    "name": "Greater Expansion",
+    "source": "https://cdn.deadlock.wiki/Greater_Expansion.png",
+    "wiki": "https://deadlock.wiki/Greater_Expansion",
+    "sha256": "e5abc1bb8a736088cc655d77534a4ea4facd0a6790c939b1d2ea3683b7e30ebb"
+  },
+  {
+    "name": "Knockdown",
+    "source": "https://cdn.deadlock.wiki/Knockdown.png",
+    "wiki": "https://deadlock.wiki/Knockdown",
+    "sha256": "23db095e0a64259295697df3caaebf505dfe8dfb836f96ac17b0b580019476ff"
+  },
+  {
+    "name": "Radiant Regeneration",
+    "source": "https://cdn.deadlock.wiki/Radiant_Regeneration.png",
+    "wiki": "https://deadlock.wiki/Radiant_Regeneration",
+    "sha256": "b38cb63b26153d29ce666b5b041064befc790778e21145ecb7bd113c945b43ae"
+  },
+  {
+    "name": "Rapid Recharge",
+    "source": "https://cdn.deadlock.wiki/Rapid_Recharge.png",
+    "wiki": "https://deadlock.wiki/Rapid_Recharge",
+    "sha256": "6d248169abc67a2c26f567170a1ab2b115051f5f8d1235d58281f07dd4c2fbe5"
+  },
+  {
+    "name": "Silence Wave",
+    "source": "https://cdn.deadlock.wiki/Silence_Wave.png",
+    "wiki": "https://deadlock.wiki/Silence_Wave",
+    "sha256": "1a808b9e1ecaaefad3aa2841cdb1ffc6a20755518b29dea37ea823468509b332"
+  },
+  {
+    "name": "Spirit Snatch",
+    "source": "https://cdn.deadlock.wiki/Spirit_Snatch.png",
+    "wiki": "https://deadlock.wiki/Spirit_Snatch",
+    "sha256": "f1e641b957213cf32d4560198d9b60d23d834bffe5c152a57f0f0092d21dacef"
+  },
+  {
+    "name": "Superior Cooldown",
+    "source": "https://cdn.deadlock.wiki/Superior_Cooldown.png",
+    "wiki": "https://deadlock.wiki/Superior_Cooldown",
+    "sha256": "6bbca3164f95e56dc7ba236411083b38b3785ba438121edfb1c475aea3c0c0c5"
+  },
+  {
+    "name": "Superior Duration",
+    "source": "https://cdn.deadlock.wiki/Superior_Duration.png",
+    "wiki": "https://deadlock.wiki/Superior_Duration",
+    "sha256": "5a09fd6faaa375c451e0d3ed68e86f5290def5cb636e222641240f42a9b3d9a6"
+  },
+  {
+    "name": "Surge of Power",
+    "source": "https://cdn.deadlock.wiki/Surge_of_Power.png",
+    "wiki": "https://deadlock.wiki/Surge_of_Power",
+    "sha256": "3ba48d46ed782658f867cb248988f01540f72000195936cf8e5e629fc5b352a5"
+  },
+  {
+    "name": "Tankbuster",
+    "source": "https://cdn.deadlock.wiki/Tankbuster.png",
+    "wiki": "https://deadlock.wiki/Tankbuster",
+    "sha256": "ffc1e42548c1ecb21e03c4f22674722e11b2b2ace1405527d45992638f798645"
+  },
+  {
+    "name": "Torment Pulse",
+    "source": "https://cdn.deadlock.wiki/Torment_Pulse.png",
+    "wiki": "https://deadlock.wiki/Torment_Pulse",
+    "sha256": "aa8a473b5e1909b925145d13b775612d6c81fae054109da17659c4b908546c52"
+  },
+  {
+    "name": "Arctic Blast",
+    "source": "https://cdn.deadlock.wiki/Arctic_Blast.png",
+    "wiki": "https://deadlock.wiki/Arctic_Blast",
+    "sha256": "58c6d4ef4642b908e17a50283e5bd4f17be9497b183b11f11f071157a988327b"
+  },
+  {
+    "name": "Boundless Spirit",
+    "source": "https://cdn.deadlock.wiki/Boundless_Spirit.png",
+    "wiki": "https://deadlock.wiki/Boundless_Spirit",
+    "sha256": "16bfc8ed68af90315bb820a6e7a32920daab89e7f5674e0074caa55c3d0c24b2"
+  },
+  {
+    "name": "Cursed Relic",
+    "source": "https://cdn.deadlock.wiki/Cursed_Relic.png",
+    "wiki": "https://deadlock.wiki/Cursed_Relic",
+    "sha256": "f744b256e9dba2ecc48d847fb76457ad9c03df48416be9ba4fa31f747630347f"
+  },
+  {
+    "name": "Echo Shard",
+    "source": "https://cdn.deadlock.wiki/Echo_Shard.png",
+    "wiki": "https://deadlock.wiki/Echo_Shard",
+    "sha256": "4c1fc4f99f2b6595d6e0562efe7c22ea7a124d805627af64e78d3f2e21ab3082"
+  },
+  {
+    "name": "Escalating Exposure",
+    "source": "https://cdn.deadlock.wiki/Escalating_Exposure.png",
+    "wiki": "https://deadlock.wiki/Escalating_Exposure",
+    "sha256": "883ee987b61c0638edb993ca45b99f687345096e601bee044c6ce974ec85289d"
+  },
+  {
+    "name": "Ethereal Shift",
+    "source": "https://cdn.deadlock.wiki/Ethereal_Shift.png",
+    "wiki": "https://deadlock.wiki/Ethereal_Shift",
+    "sha256": "3bac8d70537ec386c6ec9c741508770375ef9df6859875feca6918efdcb2b886"
+  },
+  {
+    "name": "Focus Lens",
+    "source": "https://cdn.deadlock.wiki/Focus_Lens.png",
+    "wiki": "https://deadlock.wiki/Focus_Lens",
+    "sha256": "71b5758f97d46e089c6045b0d55678a33e6976c0a1d583a86bbff872145f7482"
+  },
+  {
+    "name": "Lightning Scroll",
+    "source": "https://cdn.deadlock.wiki/Lightning_Scroll.png",
+    "wiki": "https://deadlock.wiki/Lightning_Scroll",
+    "sha256": "54df955c2946b3b206e9878c8dd52b8772fefb6400324470a70f83ca6fb21710"
+  },
+  {
+    "name": "Magic Carpet",
+    "source": "https://cdn.deadlock.wiki/Magic_Carpet.png",
+    "wiki": "https://deadlock.wiki/Magic_Carpet",
+    "sha256": "58d3e12fc34b7ee1cee244f46f81848c4657024e02e1ae7db39fe87995174e66"
+  },
+  {
+    "name": "Mercurial Magnum",
+    "source": "https://cdn.deadlock.wiki/Mercurial_Magnum.png",
+    "wiki": "https://deadlock.wiki/Mercurial_Magnum",
+    "sha256": "2265ccf77e556be0a7f92153aeb6ec878d14875095900476cf72317aff62ea1a"
+  },
+  {
+    "name": "Mystic Reverb",
+    "source": "https://cdn.deadlock.wiki/Mystic_Reverb.png",
+    "wiki": "https://deadlock.wiki/Mystic_Reverb",
+    "sha256": "8b502e4fa7164300e19b618f31a1d59a38e5537daf8dd6c6a0c17060ba0c8be8"
+  },
+  {
+    "name": "Refresher",
+    "source": "https://cdn.deadlock.wiki/Refresher.png",
+    "wiki": "https://deadlock.wiki/Refresher",
+    "sha256": "8bb76d6c7c8c769d7d8a6773c57d2818a14c8b99ccded604efb3ac69b55f6ab5"
+  },
+  {
+    "name": "Scourge",
+    "source": "https://cdn.deadlock.wiki/Scourge.png",
+    "wiki": "https://deadlock.wiki/Scourge",
+    "sha256": "0e4dd8b3b5988f4c6d90a25076aecdf4741dc1a9a1d9646202523d3dcbae9ccd"
+  },
+  {
+    "name": "Spirit Burn",
+    "source": "https://cdn.deadlock.wiki/Spirit_Burn.png",
+    "wiki": "https://deadlock.wiki/Spirit_Burn",
+    "sha256": "be3367476098c3acaaae2f2d78f147be57af1c20566d3d9fc7467608d3c3bfe6"
+  },
+  {
+    "name": "Transcendent Cooldown",
+    "source": "https://cdn.deadlock.wiki/Transcendent_Cooldown.png",
+    "wiki": "https://deadlock.wiki/Transcendent_Cooldown",
+    "sha256": "ee6d74bdf8aac0c37ebbbc62d9780b239a51e169ef46c434fd8f849174883554"
+  },
+  {
+    "name": "Vortex Web",
+    "source": "https://cdn.deadlock.wiki/Vortex_Web.png",
+    "wiki": "https://deadlock.wiki/Vortex_Web",
+    "sha256": "b1b2a4f4df431677d8b36db9bb90f631ff22a178c64674ea13e54a07ce7cfa9d"
+  },
+  {
+    "name": "Extra Health",
+    "source": "https://cdn.deadlock.wiki/Extra_Health.png",
+    "wiki": "https://deadlock.wiki/Extra_Health",
+    "sha256": "5802f7bedd3ed5f1a5c121d0ab9b877fb4cbcf2e4e5b7212339e843deb2e8ea6"
+  },
+  {
+    "name": "Extra Regen",
+    "source": "https://cdn.deadlock.wiki/Extra_Regen.png",
+    "wiki": "https://deadlock.wiki/Extra_Regen",
+    "sha256": "95bc46a07aa91bfae3378a2a101faaa5a3909a7fa0893d0e7196c7b52476e6b1"
+  },
+  {
+    "name": "Extra Stamina",
+    "source": "https://cdn.deadlock.wiki/Extra_Stamina.png",
+    "wiki": "https://deadlock.wiki/Extra_Stamina",
+    "sha256": "d051b1f9ede2c4840665364486d82d9f69ba82dd60146f71959748c4f7234fa6"
+  },
+  {
+    "name": "Grit",
+    "source": "https://cdn.deadlock.wiki/Grit.png",
+    "wiki": "https://deadlock.wiki/Grit",
+    "sha256": "e6f393d1335f92d9f7839fd7ade188fb9e74902381cb472b26c3a3b8e07b1bd9"
+  },
+  {
+    "name": "Healing Rite",
+    "source": "https://cdn.deadlock.wiki/Healing_Rite.png",
+    "wiki": "https://deadlock.wiki/Healing_Rite",
+    "sha256": "35950e191643a79c49d6e5608792c9946091e0b37d05e5516d237be87f8b4af7"
+  },
+  {
+    "name": "Melee Lifesteal",
+    "source": "https://cdn.deadlock.wiki/Melee_Lifesteal.png",
+    "wiki": "https://deadlock.wiki/Melee_Lifesteal",
+    "sha256": "396d3280454bdd4496feb612dce5ebe06ad3ccad3b509d3fc5f4b2d1c761bb33"
+  },
+  {
+    "name": "Rebuttal",
+    "source": "https://cdn.deadlock.wiki/Rebuttal.png",
+    "wiki": "https://deadlock.wiki/Rebuttal",
+    "sha256": "ea8b5d49691b834e2c0c2aa5681ebf036da05dc2daab06a24edfa42cb5fc15ed"
+  },
+  {
+    "name": "Sprint Boots",
+    "source": "https://cdn.deadlock.wiki/Sprint_Boots.png",
+    "wiki": "https://deadlock.wiki/Sprint_Boots",
+    "sha256": "99473ab8fbf4e667a63b71c913bab313b00d3242df7abfd4b87c066f51df1bed"
+  },
+  {
+    "name": "Battle Vest",
+    "source": "https://cdn.deadlock.wiki/Battle_Vest.png",
+    "wiki": "https://deadlock.wiki/Battle_Vest",
+    "sha256": "bf87c41a4a8fe5a161a17567f48cf8e118c81f8fcb5baaa1b2ed38a16a3427bb"
+  },
+  {
+    "name": "Bullet Lifesteal",
+    "source": "https://cdn.deadlock.wiki/Bullet_Lifesteal_(item).png",
+    "wiki": "https://deadlock.wiki/Bullet_Lifesteal_(item)",
+    "sha256": "6c40c2e33ef93bf00fc3311e13f8b6e4406acaaf2589aaa7d17e4f607097e57c"
+  },
+  {
+    "name": "Debuff Reducer",
+    "source": "https://cdn.deadlock.wiki/Debuff_Reducer.png",
+    "wiki": "https://deadlock.wiki/Debuff_Reducer",
+    "sha256": "238169d6174c13f2e022de860d09b75e8c501e5f395d648a1d832e7f7d104bdf"
+  },
+  {
+    "name": "Enchanter's Emblem",
+    "source": "https://cdn.deadlock.wiki/Enchanter's_Emblem.png",
+    "wiki": "https://deadlock.wiki/Enchanter%27s_Emblem",
+    "sha256": "654a2a0f1686391dfa1e97dbd7d308f192dec3212adbcff0f3d7ee8a074eda64"
+  },
+  {
+    "name": "Enduring Speed",
+    "source": "https://cdn.deadlock.wiki/Enduring_Speed.png",
+    "wiki": "https://deadlock.wiki/Enduring_Speed",
+    "sha256": "1461fb805c2a70d1c9f5a700d6db596eeb0a833246fe67a576736ab434a58498"
+  },
+  {
+    "name": "Guardian Ward",
+    "source": "https://cdn.deadlock.wiki/Guardian_Ward.png",
+    "wiki": "https://deadlock.wiki/Guardian_Ward",
+    "sha256": "d6d424f67899d0d6e7730df06f12b30383064d2d01c4f94cc3d7630fa0e51880"
+  },
+  {
+    "name": "Healbane",
+    "source": "https://cdn.deadlock.wiki/Healbane.png",
+    "wiki": "https://deadlock.wiki/Healbane",
+    "sha256": "b6a157754f5bffb9990a5e2de8c3775b07fb69f2661d1b5055b5073e2c6ab94b"
+  },
+  {
+    "name": "Healing Booster",
+    "source": "https://cdn.deadlock.wiki/Healing_Booster.png",
+    "wiki": "https://deadlock.wiki/Healing_Booster",
+    "sha256": "7a242bf419e2dad13b12010247e03be370fe8cf4993652f5d967e7990210d4b0"
+  },
+  {
+    "name": "Reactive Barrier",
+    "source": "https://cdn.deadlock.wiki/Reactive_Barrier.png",
+    "wiki": "https://deadlock.wiki/Reactive_Barrier",
+    "sha256": "7bc1ac0d56e2111a85eb6c17a986b63e90ba37bd96745bb8a7a05ef33b8a178b"
+  },
+  {
+    "name": "Restorative Locket",
+    "source": "https://cdn.deadlock.wiki/Restorative_Locket.png",
+    "wiki": "https://deadlock.wiki/Restorative_Locket",
+    "sha256": "4cee8cbace65c3a2e746df0f90fa98fd438b456312a4eb7d5211eaf79c3b0466"
+  },
+  {
+    "name": "Return Fire",
+    "source": "https://cdn.deadlock.wiki/Return_Fire.png",
+    "wiki": "https://deadlock.wiki/Return_Fire",
+    "sha256": "bb7fd0f04237749a2ed968d8c1995e5817a20166a69dac1d45baaa1597a21cb8"
+  },
+  {
+    "name": "Spirit Lifesteal",
+    "source": "https://cdn.deadlock.wiki/Spirit_Lifesteal_(item).png",
+    "wiki": "https://deadlock.wiki/Spirit_Lifesteal_(item)",
+    "sha256": "658d83b014728c37cc26417f193950594e869b711bbdc4b437dcdd1a4e64a9c4"
+  },
+  {
+    "name": "Spirit Shielding",
+    "source": "https://cdn.deadlock.wiki/Spirit_Shielding.png",
+    "wiki": "https://deadlock.wiki/Spirit_Shielding",
+    "sha256": "2e92fdb6d3046d689efc852caa3406090c2566b030f83cd310dc1021b774fcb9"
+  },
+  {
+    "name": "Trophy Collector",
+    "source": "https://cdn.deadlock.wiki/Trophy_Collector.png",
+    "wiki": "https://deadlock.wiki/Trophy_Collector",
+    "sha256": "ec0390ffa7c38bcb75165dbd2acb5b8bcc1710a5b390c5042c81c72331676f01"
+  },
+  {
+    "name": "Weapon Shielding",
+    "source": "https://cdn.deadlock.wiki/Weapon_Shielding.png",
+    "wiki": "https://deadlock.wiki/Weapon_Shielding",
+    "sha256": "4d19a8ebac3dee6dcb5b9494b03f3f358463b791008a1f38087556b1b00ff168"
+  },
+  {
+    "name": "Bullet Resilience",
+    "source": "https://cdn.deadlock.wiki/Bullet_Resilience.png",
+    "wiki": "https://deadlock.wiki/Bullet_Resilience",
+    "sha256": "036dbc7188c7e6b8329db19e0de4930823a1d5c32bbbeb707e5193c2175d37c6"
+  },
+  {
+    "name": "Counterspell",
+    "source": "https://cdn.deadlock.wiki/Counterspell.png",
+    "wiki": "https://deadlock.wiki/Counterspell",
+    "sha256": "3756d7e33dc46699a4053e6a639da1f5ea8517fc16b5c01447a305b41bdcad08"
+  },
+  {
+    "name": "Dispel Magic",
+    "source": "https://cdn.deadlock.wiki/Dispel_Magic.png",
+    "wiki": "https://deadlock.wiki/Dispel_Magic",
+    "sha256": "3d6f4fe30f5afecee0497fa98457f7bf040581802ac32ae6c23e397ab696d692"
+  },
+  {
+    "name": "Fortitude",
+    "source": "https://cdn.deadlock.wiki/Fortitude.png",
+    "wiki": "https://deadlock.wiki/Fortitude",
+    "sha256": "4c0dd77ea24115fc51ab0febeb781c113277e0bfcda0fcfe6104f85318499605"
+  },
+  {
+    "name": "Fury Trance",
+    "source": "https://cdn.deadlock.wiki/Fury_Trance.png",
+    "wiki": "https://deadlock.wiki/Fury_Trance",
+    "sha256": "44098a24f60f8205ece5665c0bd5c912e839053a5e23c5c489329c8c3d35897e"
+  },
+  {
+    "name": "Healing Nova",
+    "source": "https://cdn.deadlock.wiki/Healing_Nova.png",
+    "wiki": "https://deadlock.wiki/Healing_Nova",
+    "sha256": "8434c101f8aae3c2446347c2d25cb789bf2ea5625d08cc48314682f3b89941c6"
+  },
+  {
+    "name": "Lifestrike",
+    "source": "https://cdn.deadlock.wiki/Lifestrike.png",
+    "wiki": "https://deadlock.wiki/Lifestrike",
+    "sha256": "5abfc72f10368466d83ae8f370991adeaa5ba71101949f99f2674dfcc5e1baeb"
+  },
+  {
+    "name": "Majestic Leap",
+    "source": "https://cdn.deadlock.wiki/Majestic_Leap.png",
+    "wiki": "https://deadlock.wiki/Majestic_Leap",
+    "sha256": "69407af2e3d647a90b0ecd0c5077e5fee3d0199863e2f3edea507c5293c2503d"
+  },
+  {
+    "name": "Metal Skin",
+    "source": "https://cdn.deadlock.wiki/Metal_Skin.png",
+    "wiki": "https://deadlock.wiki/Metal_Skin",
+    "sha256": "6d39e58691ba407c138b87ed79e09ec0f8b9f90e769ad8662b764e0f476674c3"
+  },
+  {
+    "name": "Rescue Beam",
+    "source": "https://cdn.deadlock.wiki/Rescue_Beam.png",
+    "wiki": "https://deadlock.wiki/Rescue_Beam",
+    "sha256": "e2614911ca85476d9ec8d71038397202caf18eef9c593ceace6b4f34944d27c4"
+  },
+  {
+    "name": "Spirit Resilience",
+    "source": "https://cdn.deadlock.wiki/Spirit_Resilience.png",
+    "wiki": "https://deadlock.wiki/Spirit_Resilience",
+    "sha256": "260fd52de8081869f51f1289723c5deb367203c7156b66f0f88ba63164120ece"
+  },
+  {
+    "name": "Stamina Mastery",
+    "source": "https://cdn.deadlock.wiki/Stamina_Mastery.png",
+    "wiki": "https://deadlock.wiki/Stamina_Mastery",
+    "sha256": "33fe6ef999fa424d99ed5610bcda4bd2294844566cd31304126ea5c048f29af0"
+  },
+  {
+    "name": "Veil Walker",
+    "source": "https://cdn.deadlock.wiki/Veil_Walker.png",
+    "wiki": "https://deadlock.wiki/Veil_Walker",
+    "sha256": "f834e0170d31f3d29776cd3a6c758c2ed3c4443e8a2d634096156cdef4883a18"
+  },
+  {
+    "name": "Warp Stone",
+    "source": "https://cdn.deadlock.wiki/Warp_Stone.png",
+    "wiki": "https://deadlock.wiki/Warp_Stone",
+    "sha256": "eea28131641d5858f5441f87b5a7a3040540fa47ae62ffd8fac5368b5afa475a"
+  },
+  {
+    "name": "Cheat Death",
+    "source": "https://cdn.deadlock.wiki/Cheat_Death.png",
+    "wiki": "https://deadlock.wiki/Cheat_Death",
+    "sha256": "3874cdc1a6e26c9bd04d9260ad30c291df7636f3cf9352d6ab298f01b5c1c97d"
+  },
+  {
+    "name": "Colossus",
+    "source": "https://cdn.deadlock.wiki/Colossus.png",
+    "wiki": "https://deadlock.wiki/Colossus",
+    "sha256": "6e64d361ce74b7832f33127245ece942b23e4df5194ad91fabee41d7d221ed6a"
+  },
+  {
+    "name": "Divine Barrier",
+    "source": "https://cdn.deadlock.wiki/Divine_Barrier.png",
+    "wiki": "https://deadlock.wiki/Divine_Barrier",
+    "sha256": "ce9e783106654c076a14aaab9423aa3bbccf70bbf936d6b0f1c181fafd31af2f"
+  },
+  {
+    "name": "Diviner's Kevlar",
+    "source": "https://cdn.deadlock.wiki/Diviner's_Kevlar.png",
+    "wiki": "https://deadlock.wiki/Diviner%27s_Kevlar",
+    "sha256": "15eba2642527296d9651e527a8cf606fe51f3dbc85ddd8f98a940078499ad019"
+  },
+  {
+    "name": "Healing Tempo",
+    "source": "https://cdn.deadlock.wiki/Healing_Tempo.png",
+    "wiki": "https://deadlock.wiki/Healing_Tempo",
+    "sha256": "27c6acadd8256decea95535edf5dd56222610f4a59722413367de2f4d8ce2b5a"
+  },
+  {
+    "name": "Indomitable",
+    "source": "https://cdn.deadlock.wiki/Indomitable.png",
+    "wiki": "https://deadlock.wiki/Indomitable",
+    "sha256": "9b2c90c29d52eb274fc28f9ca95197c1d60e3a42ca99a1e8701965afbf2dd57a"
+  },
+  {
+    "name": "Infuser",
+    "source": "https://cdn.deadlock.wiki/Infuser.png",
+    "wiki": "https://deadlock.wiki/Infuser",
+    "sha256": "260c30a0a3c70f0cbb5626a7f9809f46d623874be54856834958b3456942b9b6"
+  },
+  {
+    "name": "Inhibitor",
+    "source": "https://cdn.deadlock.wiki/Inhibitor.png",
+    "wiki": "https://deadlock.wiki/Inhibitor",
+    "sha256": "14a5cc6e2bcdac876e7c2e5e41d7989b8a86c5ccf9deda98a9d8804716a63ff6"
+  },
+  {
+    "name": "Juggernaut",
+    "source": "https://cdn.deadlock.wiki/Juggernaut.png",
+    "wiki": "https://deadlock.wiki/Juggernaut",
+    "sha256": "a6562193e5f5670ae2ccba3aa969e105616f7f5e1a53240032787aaba6968104"
+  },
+  {
+    "name": "Leech",
+    "source": "https://cdn.deadlock.wiki/Leech.png",
+    "wiki": "https://deadlock.wiki/Leech",
+    "sha256": "b6370b76509ec09d96a3e21be0b11086bfe7062dd4c697aa3eebcdaad2742b9f"
+  },
+  {
+    "name": "Phantom Strike",
+    "source": "https://cdn.deadlock.wiki/Phantom_Strike.png",
+    "wiki": "https://deadlock.wiki/Phantom_Strike",
+    "sha256": "da6d5c08c0d11192000de06179db1b69698eeda9ae3c09343293886ee006a279"
+  },
+  {
+    "name": "Plated Armor",
+    "source": "https://cdn.deadlock.wiki/Plated_Armor.png",
+    "wiki": "https://deadlock.wiki/Plated_Armor",
+    "sha256": "9f0c1c087256bc8e55edbda900911c13d15b4ee872d08dfc3a22a11c7ef500ff"
+  },
+  {
+    "name": "Siphon Bullets",
+    "source": "https://cdn.deadlock.wiki/Siphon_Bullets.png",
+    "wiki": "https://deadlock.wiki/Siphon_Bullets",
+    "sha256": "f3bf372c537c6c05d9639edab9a92f357d698b5bb72484374c5400c49bd0b25a"
+  },
+  {
+    "name": "Spellbreaker",
+    "source": "https://cdn.deadlock.wiki/Spellbreaker.png",
+    "wiki": "https://deadlock.wiki/Spellbreaker",
+    "sha256": "550ef6cc161b5f2c55605a470340c9c2bc148cd1fb6aabaaa7ba1dd85eac0da8"
+  },
+  {
+    "name": "Unstoppable",
+    "source": "https://cdn.deadlock.wiki/Unstoppable.png",
+    "wiki": "https://deadlock.wiki/Unstoppable",
+    "sha256": "3eca4a160cda9cfd5e08b2d9ed592dd7b1b3154bc8c80c9cfa974fdbce8f6509"
+  },
+  {
+    "name": "Vampiric Burst",
+    "source": "https://cdn.deadlock.wiki/Vampiric_Burst.png",
+    "wiki": "https://deadlock.wiki/Vampiric_Burst",
+    "sha256": "ccbfb5bd4c0167a897c73be2e797e734959cc6ab32b20c00fa49b02986ebfda8"
+  },
+  {
+    "name": "Witchmail",
+    "source": "https://cdn.deadlock.wiki/Witchmail.png",
+    "wiki": "https://deadlock.wiki/Witchmail",
+    "sha256": "51469216d9176fce957a2e7fac49bf2aed58d28b7b3f8a796389e10175b212ca"
+  }
+]

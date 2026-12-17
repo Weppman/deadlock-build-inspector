@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build Inspector</title>
+  <script src="https://extension-files.twitch.tv/helper/v1/twitch-ext.min.js"></script>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <main id="overlay" hidden aria-label="Build Inspector">
+    <div id="gameFrame"><div id="spots"></div></div>
+    <button id="launch" aria-label="Open Build Inspector" aria-expanded="false">
+      <img src="eye.webp" alt=""><span id="launchText">Item shop</span>
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg>
+    </button>
+    <section id="drawer" class="paper" hidden aria-label="Build and item shop">
+      <div class="mast">
+        <img src="eye.webp" alt=""><h1>Build Inspector</h1>
+        <button class="cross" id="closeDrawer" aria-label="Close inspector"></button>
+      </div>
+      <nav class="tabs" aria-label="Inventory views">
+        <button id="equipped">Equipped <span id="quantity"></span></button>
+        <button id="shop">Item shop</button>
+      </nav>
+      <div id="build">
+        <div class="caption"><span id="source"></span><span id="total"></span></div>
+        <div id="rack"></div>
+        <p id="rackHint"></p>
+      </div>
+      <div id="catalog" hidden>
+        <label class="finder">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.7"/><path d="m13 13 4 4"/></svg>
+          <input id="search" type="search" placeholder="Find an item" aria-label="Find an item" autocomplete="off" spellcheck="false">
+        </label>
+        <div id="filters" aria-label="Item category"></div>
+        <div id="results"></div>
+      </div>
+    </section>
+    <article id="card" class="paper" hidden aria-label="Item details">
+      <header>
+        <div id="art"></div>
+        <div class="title">
+          <div id="kind" class="smallcaps"></div>
+          <h2 id="itemName"></h2>
+          <div id="price"></div>
+        </div>
+        <button class="cross" id="closeItem" aria-label="Close item"></button>
+      </header>
+      <div id="cardBody">
+        <div id="statLine"></div>
+        <div class="effectHeader"><span id="type"></span><span id="cooldown"></span></div>
+        <p id="effect"></p>
+        <div id="groups" hidden></div>
+        <div id="upgrade"></div>
+      </div>
+      <footer>
+        <button id="pin" aria-pressed="false">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8 3 9 9m-2-2-5 6-2-4-4-2 6-5M7 13l-5 5"/></svg><span>Pin</span>
+        </button>
+        <button id="more" aria-expanded="false"><span>All stats</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg></button>
+      </footer>
+    </article>
+  </main>
+  <script src="items.js"></script>
+  <script src="common.js"></script>
+  <script src="viewer.js"></script>
+  <script src="twitch.js"></script>
+</body>
+</html>

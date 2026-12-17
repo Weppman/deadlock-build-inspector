@@ -1,0 +1,11 @@
+__pycache__/
+config.json
+results/*
+screenshots/*
+live_items.json
+runtime/*
+!*/README.txt
+.wrangler/
+node_modules/
+build/
+dist/

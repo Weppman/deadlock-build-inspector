@@ -1,0 +1,7585 @@
+[
+  {
+    "name": "Close Quarters",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Close Quarters.png",
+    "wiki": "https://deadlock.wiki/Close_Quarters",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Melee Resist",
+            "value": "+20%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Deal additional Weapon Damage when in close range to your target.",
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+20%"
+          },
+          {
+            "label": "Close Range",
+            "value": "15m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Extended Magazine",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Extended Magazine.png",
+    "wiki": "https://deadlock.wiki/Extended_Magazine",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Max Ammo",
+            "value": "+30%"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+8%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Headshot Booster",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Headshot Booster.png",
+    "wiki": "https://deadlock.wiki/Headshot_Booster",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+30"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "9s",
+        "text": "Your next headshot against an enemy Hero deals bonus weapon damage.",
+        "stats": [
+          {
+            "label": "Head Shot Bonus Damage",
+            "value": "+45"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "High-Velocity Rounds",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/High-Velocity Rounds.png",
+    "wiki": "https://deadlock.wiki/High-Velocity_Rounds",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Velocity",
+            "value": "+45%"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+8%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Monster Rounds",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Monster Rounds.png",
+    "wiki": "https://deadlock.wiki/Monster_Rounds",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Damage vs. NPCs",
+            "value": "+25%"
+          },
+          {
+            "label": "Bullet Resist vs. NPCs",
+            "value": "+25%"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rapid Rounds",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Rapid Rounds.png",
+    "wiki": "https://deadlock.wiki/Rapid_Rounds",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "+9%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Restorative Shot",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Restorative Shot.png",
+    "wiki": "https://deadlock.wiki/Restorative_Shot",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+6%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "6s",
+        "text": "Your next bullet will heal you based on what target you hit.",
+        "stats": [
+          {
+            "label": "Healing From Heroes",
+            "value": "50"
+          },
+          {
+            "label": "Healing From NPCs / Orbs",
+            "value": "20"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Active Reload",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Active Reload.png",
+    "wiki": "https://deadlock.wiki/Active_Reload",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Max Ammo",
+            "value": "+20%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "12s",
+        "text": "While reloading, pressing Reload during the highlighted portion will instantly finish your reload and grant you Fire Rate, Bullet Lifesteal and Move Speed.",
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "+25%"
+          },
+          {
+            "label": "Bullet Lifesteal",
+            "value": "+16%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+0.75m/s"
+          },
+          {
+            "label": "Duration",
+            "value": "7s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fleetfoot",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Fleetfoot.png",
+    "wiki": "https://deadlock.wiki/Fleetfoot",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+6%"
+          },
+          {
+            "label": "Slide Distance",
+            "value": "+35%"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "+6%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Removes the Move Speed penalty while shooting.",
+        "stats": []
+      },
+      {
+        "type": "Active",
+        "cooldown": "16s",
+        "text": "Gain bonus Move Speed and Slow Resistance.",
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "+3m/s"
+          },
+          {
+            "label": "Slow Resist",
+            "value": "+40%"
+          },
+          {
+            "label": "Duration",
+            "value": "5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Intensifying Magazine",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Intensifying Magazine.png",
+    "wiki": "https://deadlock.wiki/Intensifying_Magazine",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Max Ammo",
+            "value": "+20%"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Increases Weapon Damage as you continuously fire your weapon.",
+        "stats": [
+          {
+            "label": "Max Weapon Damage",
+            "value": "45%"
+          },
+          {
+            "label": "Time for Max Damage",
+            "value": "2.5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Kinetic Dash",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Kinetic Dash.png",
+    "wiki": "https://deadlock.wiki/Kinetic_Dash",
+    "built_from": [
+      "Extra Stamina"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Stamina",
+            "value": "+1"
+          },
+          {
+            "label": "Stamina Recovery",
+            "value": "+12%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "When you Dash-Jump you gain Fire Rate and bonus Ammo until your next reload. Lasts up to 7s.",
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "+25%"
+          },
+          {
+            "label": "Ammo",
+            "value": "+6"
+          },
+          {
+            "label": "Duration",
+            "value": "7s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Long Range",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Long Range.png",
+    "wiki": "https://deadlock.wiki/Long_Range",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Fall-off Range",
+            "value": "+8%"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+0.75m/s"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Deal additional Weapon Damage when beyond a minimum distance from your target.",
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+40%"
+          },
+          {
+            "label": "Min. Distance",
+            "value": "15m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Melee Charge",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Melee Charge.png",
+    "wiki": "https://deadlock.wiki/Melee_Charge",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Heavy Melee Distance",
+            "value": "+50%"
+          },
+          {
+            "label": "Melee Damage",
+            "value": "+10%"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "+6%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "5s",
+        "text": "Your next Heavy Melee attack against an enemy deals increased damage.",
+        "stats": [
+          {
+            "label": "Bonus Heavy Damage",
+            "value": "+25%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mystic Shot",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Mystic Shot.png",
+    "wiki": "https://deadlock.wiki/Mystic_Shot",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Power",
+            "value": "+7"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "8s",
+        "text": "Your next bullet deals bonus spirit damage.",
+        "stats": [
+          {
+            "label": "Spirit Damage",
+            "value": "+40",
+            "scaling": "+0.9 per Spirit Power"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Opening Rounds",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Opening Rounds.png",
+    "wiki": "https://deadlock.wiki/Opening_Rounds",
+    "built_from": [
+      "High-Velocity Rounds"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Velocity",
+            "value": "+60%"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+8%"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+7"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your attacks have additional Weapon Damage against enemies above 50% health.",
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+25%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Recharging Rush",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Recharging Rush.png",
+    "wiki": "https://deadlock.wiki/Recharging_Rush",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Max Ammo",
+            "value": "+20%"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "25s",
+        "text": "Dealing significant weapon damage replenishes a charge for each of your charged abilities.",
+        "stats": [
+          {
+            "label": "Damage Threshold",
+            "value": "200"
+          },
+          {
+            "label": "Time Frame",
+            "value": "3.5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Slowing Bullets",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Slowing Bullets.png",
+    "wiki": "https://deadlock.wiki/Slowing_Bullets",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your bullets build up a Movement Slow on enemies.",
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "-24%"
+          },
+          {
+            "label": "Dash Distance",
+            "value": "-20%"
+          },
+          {
+            "label": "Slow Duration",
+            "value": "3.5s"
+          },
+          {
+            "label": "Buildup Per Shot",
+            "value": "0.7%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spirit Shredder",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Spirit Shredder.png",
+    "wiki": "https://deadlock.wiki/Spirit_Shredder",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them.",
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "-8%"
+          },
+          {
+            "label": "Spirit Lifesteal",
+            "value": "+10%"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "8s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Split Shot",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Split Shot.png",
+    "wiki": "https://deadlock.wiki/Split_Shot",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "27s",
+        "text": "Make your weapon fire multishot.\nHitting more than one Hero per attack will grant a stacking weapon damage bonus.\nTargets can only be hit once per multishot.",
+        "stats": [
+          {
+            "label": "Weapon Multishot",
+            "value": "5"
+          },
+          {
+            "label": "Weapon Damage per Stack",
+            "value": "+8%"
+          },
+          {
+            "label": "Duration",
+            "value": "5s"
+          },
+          {
+            "label": "Max Stacks",
+            "value": "5"
+          },
+          {
+            "label": "Bonus Duration",
+            "value": "12s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Stalker",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Stalker.png",
+    "wiki": "https://deadlock.wiki/Stalker",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Footstep Sound Distance",
+            "value": "-50%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+50"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "6s",
+        "text": "Dealing weapon damage at close range opens a wound and grants you bonus move speed.\nWounded enemies take spirit damage over time, have reduced bullet resist, and are revealed through walls.",
+        "stats": [
+          {
+            "label": "Damage Per Second",
+            "value": "17"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "-6%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+1.5m/s"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "5s"
+          },
+          {
+            "label": "Close Range",
+            "value": "8m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Swift Striker",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Swift Striker.png",
+    "wiki": "https://deadlock.wiki/Swift_Striker",
+    "built_from": [
+      "Rapid Rounds"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "+20%"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+0.75m/s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Titanic Magazine",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Titanic Magazine.png",
+    "wiki": "https://deadlock.wiki/Titanic_Magazine",
+    "built_from": [
+      "Extended Magazine"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Max Ammo",
+            "value": "+100%"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+14%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Weakening Headshot",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Weakening Headshot.png",
+    "wiki": "https://deadlock.wiki/Weakening_Headshot",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+60"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Landing a Headshot reduces their Bullet Resist.",
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "-12%"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "12s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Alchemical Fire",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Alchemical Fire.png",
+    "wiki": "https://deadlock.wiki/Alchemical_Fire",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Power",
+            "value": "+10"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "30s",
+        "text": "Throw a flask that explodes on contact, creating an area that does increasing spirit damage per second and reduces enemy Bullet Resist.\n50% less effective vs non-heroes.",
+        "stats": [
+          {
+            "label": "Damage Per Second",
+            "value": "45",
+            "scaling": "+0.2 per Spirit Power"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "-7%",
+            "scaling": "+-0.055 per Spirit Power"
+          },
+          {
+            "label": "Max DPS",
+            "value": "95",
+            "scaling": "+0.4 per Spirit Power"
+          },
+          {
+            "label": "Radius",
+            "value": "10m"
+          },
+          {
+            "label": "Duration",
+            "value": "5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ballistic Enchantment",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Ballistic Enchantment.png",
+    "wiki": "https://deadlock.wiki/Ballistic_Enchantment",
+    "built_from": [
+      "Mystic Expansion"
+    ],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Imbue an ability with increased range. Dealing damage with that ability grants you increased weapon damage per unique hero hit. Has reduced effect on non-heroes.",
+        "stats": [
+          {
+            "label": "Weapon Damage per Stack",
+            "value": "+20%"
+          },
+          {
+            "label": "Ability Range",
+            "value": "+22%"
+          },
+          {
+            "label": "Duration",
+            "value": "20s"
+          },
+          {
+            "label": "Non-Hero Weapon Damage",
+            "value": "+5%"
+          },
+          {
+            "label": "Non-Hero Stack Limit",
+            "value": "8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Berserker",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Berserker.png",
+    "wiki": "https://deadlock.wiki/Berserker",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "+8%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your Weapon Damage increases as you take sustained damage.",
+        "stats": [
+          {
+            "label": "Weapon Damage per Stack",
+            "value": "+7%"
+          },
+          {
+            "label": "Damage taken to Stack",
+            "value": "120"
+          },
+          {
+            "label": "Max Stacks",
+            "value": "10"
+          },
+          {
+            "label": "Duration",
+            "value": "10s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Blood Tribute",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Blood Tribute.png",
+    "wiki": "https://deadlock.wiki/Blood_Tribute",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Debuff Resist",
+            "value": "+8%"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "+8%"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+4"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": null,
+        "text": "Toggle: Continually sacrifice Health to improve fire rate, Debuff Resistance and Move Speed.",
+        "stats": [
+          {
+            "label": "Health Drain",
+            "value": "50/s"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "+35%"
+          },
+          {
+            "label": "Debuff Resist",
+            "value": "+35%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+2m/s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Burst Fire",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Burst Fire.png",
+    "wiki": "https://deadlock.wiki/Burst_Fire",
+    "built_from": [
+      "Rapid Rounds"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Slide Distance",
+            "value": "+50%"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "9s",
+        "text": "Briefly gain Fire Rate and Move Speed when one of your bullets hits a hero.",
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "+32%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+1.25m/s"
+          },
+          {
+            "label": "Duration",
+            "value": "4.5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cultist Sacrifice",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Cultist Sacrifice.png",
+    "wiki": "https://deadlock.wiki/Cultist_Sacrifice",
+    "built_from": [
+      "Monster Rounds"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Out of Combat Regen",
+            "value": "+2"
+          },
+          {
+            "label": "Weapon Damage vs. NPCs",
+            "value": "+30%"
+          },
+          {
+            "label": "Bullet Resist vs. NPCs",
+            "value": "+30%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "270s",
+        "text": "Target an enemy NPC and consume it for 170% Bonus Souls and grants a powerful long lasting buff.",
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+10%",
+            "scaling": "+0.8 per boon"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+50",
+            "scaling": "+4 per boon"
+          },
+          {
+            "label": "Ability Range",
+            "value": "+12%"
+          },
+          {
+            "label": "Duration",
+            "value": "160s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Escalating Resilience",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Escalating Resilience.png",
+    "wiki": "https://deadlock.wiki/Escalating_Resilience",
+    "built_from": [
+      "Extended Magazine"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Max Ammo",
+            "value": "+35%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+75"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+18%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Grants Bullet Resist when your bullets hit a hero. Each shot can only grant one stack.",
+        "stats": [
+          {
+            "label": "Max Bullet Resist",
+            "value": "30%"
+          },
+          {
+            "label": "Bullet Resist per Stack",
+            "value": "2%"
+          },
+          {
+            "label": "Stack Duration",
+            "value": "24s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Express Shot",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Express Shot.png",
+    "wiki": "https://deadlock.wiki/Express_Shot",
+    "built_from": [
+      "High-Velocity Rounds"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Velocity",
+            "value": "+60%"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+8%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "8s",
+        "text": "Your next attack will fire twice in quick succession with increased damage and velocity. This attack consumes extra ammo.",
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "125%",
+            "scaling": "+2 per boon"
+          },
+          {
+            "label": "Weapon Damage (Alt Fire)",
+            "value": "38%",
+            "scaling": "+1.12 per boon"
+          },
+          {
+            "label": "Bullet Velocity",
+            "value": "100"
+          },
+          {
+            "label": "Extra Ammo Consumed",
+            "value": "2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Headhunter",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Headhunter.png",
+    "wiki": "https://deadlock.wiki/Headhunter",
+    "built_from": [
+      "Headshot Booster"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+5%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+50"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "8s",
+        "text": "Your next headshot against an enemy Hero deals bonus weapon damage, heal you, and briefly grants bonus move speed.",
+        "stats": [
+          {
+            "label": "Head Shot Bonus Damage",
+            "value": "+75",
+            "scaling": "+4 per boon"
+          },
+          {
+            "label": "Heal Per Headshot",
+            "value": "4%",
+            "scaling": "+0.06 per boon"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+1.75m/s"
+          },
+          {
+            "label": "Move Speed Duration",
+            "value": "3s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Heroic Aura",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Heroic Aura.png",
+    "wiki": "https://deadlock.wiki/Heroic_Aura",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Sprint Speed",
+            "value": "+1.5m/s"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Provides Bullet Resist to nearby friendly units.",
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "+17%"
+          },
+          {
+            "label": "Radius",
+            "value": "35m"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "22s",
+        "text": "Provides move speed and fire rate to you and nearby allies. Minions get double value.",
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "+2.25m/s"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "+26%"
+          },
+          {
+            "label": "Active Radius",
+            "value": "35m"
+          },
+          {
+            "label": "Duration",
+            "value": "7s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Hollow Point",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Hollow Point.png",
+    "wiki": "https://deadlock.wiki/Hollow_Point",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Out of Combat Regen",
+            "value": "+4.5"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+125"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "When you are above 65% health, deal additional Weapon Damage and your bullets reduce enemy Bullet Resist.",
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+35%"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "-10%"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "8s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Hunter's Aura",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Hunter's Aura.png",
+    "wiki": "https://deadlock.wiki/Hunter%27s_Aura",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+100"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+0.75m/s"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Reduces nearby enemies' Bullet Resist and Fire Rate. If there is only one enemy hero nearby, this effect is doubled.",
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "-10%"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "-15%"
+          },
+          {
+            "label": "Radius",
+            "value": "15m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Point Blank",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Point Blank.png",
+    "wiki": "https://deadlock.wiki/Point_Blank",
+    "built_from": [
+      "Close Quarters"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+75"
+          },
+          {
+            "label": "Melee Resist",
+            "value": "+30%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "When in close range to your target, gain Weapon Damage and your bullets apply a Movement Slow.",
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+50%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "-20%"
+          },
+          {
+            "label": "Slow Duration",
+            "value": "2.5s"
+          },
+          {
+            "label": "Close Range",
+            "value": "15m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Shadow Weave",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Shadow Weave.png",
+    "wiki": "https://deadlock.wiki/Shadow_Weave",
+    "built_from": [
+      "Sprint Boots"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Out of Combat Regen",
+            "value": "+5"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+2m/s"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "37s",
+        "text": "Become Stealthed. Whenever you take damage while Stealthed you get briefly revealed.",
+        "stats": [
+          {
+            "label": "Duration",
+            "value": "13s"
+          },
+          {
+            "label": "Spot Radius",
+            "value": "20m"
+          },
+          {
+            "label": "Invis Sprint Speed",
+            "value": "+5m/s"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": null,
+        "text": "Attacking or using an ability will end your stealth and start an ambush, temporarily granting you bonus Weapon Damage and Spirit Power.",
+        "stats": [
+          {
+            "label": "Ambush Weapon Damage",
+            "value": "+50%"
+          },
+          {
+            "label": "Ambush Spirit Power",
+            "value": "+25"
+          },
+          {
+            "label": "Ambush Duration",
+            "value": "5s"
+          },
+          {
+            "label": "Time to Full Ambush",
+            "value": "6s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sharpshooter",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Sharpshooter.png",
+    "wiki": "https://deadlock.wiki/Sharpshooter",
+    "built_from": [
+      "Long Range",
+      "High-Velocity Rounds"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Fall-off Range",
+            "value": "+18%"
+          },
+          {
+            "label": "Weapon Zoom",
+            "value": "+25%"
+          },
+          {
+            "label": "Bullet Velocity",
+            "value": "+60%"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+10%"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+1m/s"
+          },
+          {
+            "label": "Move Speed",
+            "value": "-0.7m/s"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Deal additional Weapon Damage when beyond a minimum distance from your target.",
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+60%"
+          },
+          {
+            "label": "Min. Distance",
+            "value": "15m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spirit Rend",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Spirit Rend.png",
+    "wiki": "https://deadlock.wiki/Spirit_Rend",
+    "built_from": [
+      "Spirit Shredder"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+75"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your bullets apply a debuff that reduces the Spirit Resist of the target and grants you and your allies Spirit Lifesteal against them.",
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "-8%"
+          },
+          {
+            "label": "Spirit Lifesteal",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "2s",
+        "text": "Landing headshots against the target reduces their Spirit Resist further.",
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "-7%"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "8s"
+          },
+          {
+            "label": "Max Stacks",
+            "value": "4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tesla Bullets",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Tesla Bullets.png",
+    "wiki": "https://deadlock.wiki/Tesla_Bullets",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": "0.2s",
+        "text": "Your bullets have a chance to shock your target. The shock will jump to a nearby enemy.",
+        "stats": [
+          {
+            "label": "Shock Damage",
+            "value": "33",
+            "scaling": "+0.19 per Spirit Power"
+          },
+          {
+            "label": "Proc Chance",
+            "value": "15%"
+          },
+          {
+            "label": "Max Jumps",
+            "value": "4"
+          },
+          {
+            "label": "Jump Radius",
+            "value": "8m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Toxic Bullets",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Toxic Bullets.png",
+    "wiki": "https://deadlock.wiki/Toxic_Bullets",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your bullets build up a Bleed on enemies, causing them to lose a percentage of their Max Health over time. Also reduces Incoming Healing on the bleeding target.",
+        "stats": [
+          {
+            "label": "Bleed Damage",
+            "value": "1.9% DPS",
+            "scaling": "+0.006 per Spirit Power"
+          },
+          {
+            "label": "Incoming Healing",
+            "value": "-40%"
+          },
+          {
+            "label": "Duration",
+            "value": "4s"
+          },
+          {
+            "label": "Buildup Per Shot",
+            "value": "1.28%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Weighted Shots",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Weighted Shots.png",
+    "wiki": "https://deadlock.wiki/Weighted_Shots",
+    "built_from": [
+      "Slowing Bullets"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+30%"
+          },
+          {
+            "label": "Debuff Resist",
+            "value": "+22%"
+          },
+          {
+            "label": "Stamina Recovery",
+            "value": "-14%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "-0.5m/s"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your bullets build up a Movement Slow on enemies.",
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "-24%"
+          },
+          {
+            "label": "Dash Distance",
+            "value": "-20%"
+          },
+          {
+            "label": "Slow Duration",
+            "value": "3.5s"
+          },
+          {
+            "label": "Buildup Per Shot",
+            "value": "0.7%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Armor Piercer",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Armor Piercer.png",
+    "wiki": "https://deadlock.wiki/Armor_Piercer",
+    "built_from": [
+      "High-Velocity Rounds"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Velocity",
+            "value": "+60%"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+8%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your Bullets have a chance to become unavoidable, piercing through enemies and ignoring their Bullet Resistance.",
+        "stats": [
+          {
+            "label": "Proc Chance",
+            "value": "60%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Capacitor",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Capacitor.png",
+    "wiki": "https://deadlock.wiki/Capacitor",
+    "built_from": [
+      "Tesla Bullets"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "+5%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "0.2s",
+        "text": "Your bullets have a chance to shock your target. The shock will jump to a nearby enemy.",
+        "stats": [
+          {
+            "label": "Shock Damage",
+            "value": "37",
+            "scaling": "+0.19 per Spirit Power"
+          },
+          {
+            "label": "Proc Chance",
+            "value": "20%"
+          },
+          {
+            "label": "Max Jumps",
+            "value": "6"
+          },
+          {
+            "label": "Jump Radius",
+            "value": "10m"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "40s",
+        "text": "Launch a projectile that deals damage, applies a strong slow that recovers over time, prevents Stamina usage and Silences their movement-based items and abilities.",
+        "stats": [
+          {
+            "label": "Damage",
+            "value": "100"
+          },
+          {
+            "label": "Max Move Speed",
+            "value": "-60%"
+          },
+          {
+            "label": "Slow Duration",
+            "value": "3s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Crippling Headshot",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Crippling Headshot.png",
+    "wiki": "https://deadlock.wiki/Crippling_Headshot",
+    "built_from": [
+      "Weakening Headshot"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+125"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Landing a Headshot will reduce their Bullet, Spirit Resist, and Incoming Healing.",
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "-16%"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "-16%"
+          },
+          {
+            "label": "Incoming Healing",
+            "value": "-40%"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "12s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Crushing Fists",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Crushing Fists.png",
+    "wiki": "https://deadlock.wiki/Crushing_Fists",
+    "built_from": [
+      "Melee Charge"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Heavy Melee Distance",
+            "value": "+60%"
+          },
+          {
+            "label": "Melee Damage",
+            "value": "+22%"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "+12%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "5s",
+        "text": "Your next Heavy Melee attack against an enemy deals increased damage.",
+        "stats": [
+          {
+            "label": "Bonus Heavy Damage",
+            "value": "+25%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your melee damage will restore ammo and apply a stacking bullet resist debuff on enemies. Heavy melee applies 2 stacks.\nIf the target reaches max stacks, they will be stunned.",
+        "stats": [
+          {
+            "label": "Ammo",
+            "value": "+15%"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "-5%"
+          },
+          {
+            "label": "Max Stacks",
+            "value": "6"
+          },
+          {
+            "label": "Stun Duration",
+            "value": "0.75s"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "8s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Frenzy",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Frenzy.png",
+    "wiki": "https://deadlock.wiki/Frenzy",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+160"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "+15%"
+          },
+          {
+            "label": "Bullet Lifesteal",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "16s",
+        "text": "While you are below 50% health, you gain stat bonuses for a duration and existing debuffs on you are reduced.",
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "4m/s"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "40%"
+          },
+          {
+            "label": "Debuff Resist",
+            "value": "+40%"
+          },
+          {
+            "label": "Duration",
+            "value": "10s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Glass Cannon",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Glass Cannon.png",
+    "wiki": "https://deadlock.wiki/Glass_Cannon",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+85%"
+          },
+          {
+            "label": "Max Health",
+            "value": "-13%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Each hero kill grants permanent Fire Rate (up to a max of 8 times). Death results in the loss of 1 stack.",
+        "stats": [
+          {
+            "label": "Fire Rate per Kill",
+            "value": "+7%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lucky Shot",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Lucky Shot.png",
+    "wiki": "https://deadlock.wiki/Lucky_Shot",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Max Ammo",
+            "value": "+30%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your bullets have a chance to be empowered, causing them to deal bonus weapon damage on hit.\nBonus damage cannot Crit.",
+        "stats": [
+          {
+            "label": "Bonus Weapon Damage",
+            "value": "+100%"
+          },
+          {
+            "label": "Proc Chance",
+            "value": "25%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ricochet",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Ricochet.png",
+    "wiki": "https://deadlock.wiki/Ricochet",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "+18%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your bullets will ricochet on enemies near your target, applying any bullet procs and dealing a percentage of the original damage.",
+        "stats": [
+          {
+            "label": "Ricochet Damage",
+            "value": "65%"
+          },
+          {
+            "label": "Ricochet Targets",
+            "value": "2"
+          },
+          {
+            "label": "Ricochet Range",
+            "value": "13m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Silencer",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Silencer.png",
+    "wiki": "https://deadlock.wiki/Silencer",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+12%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your bullets reduce the target's outgoing spirit damage.",
+        "stats": [
+          {
+            "label": "Spirit Damage Reduction",
+            "value": "-25%"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "6s"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your bullets build up to a Silence. Victims are immune to the build up for 10s after silence expires.",
+        "stats": [
+          {
+            "label": "Silence Duration",
+            "value": "2.5s"
+          },
+          {
+            "label": "Immunity Duration",
+            "value": "10s"
+          },
+          {
+            "label": "Buildup Per Shot",
+            "value": "1.04%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spellslinger",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Spellslinger.png",
+    "wiki": "https://deadlock.wiki/Spellslinger",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Ability Cooldown Reduction",
+            "value": "+5%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "While in-combat whenever you cast an ability or item, gain a stacking buff that improves fire rate and reload speed.\nEach stack refreshes the duration.",
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "+11%"
+          },
+          {
+            "label": "Reload Time",
+            "value": "-10%"
+          },
+          {
+            "label": "Max Stacks",
+            "value": "6"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "18s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spiritual Overflow",
+    "category": "Weapon",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Spiritual Overflow.png",
+    "wiki": "https://deadlock.wiki/Spiritual_Overflow",
+    "built_from": [
+      "Spirit Lifesteal"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Ability Duration",
+            "value": "+13%"
+          },
+          {
+            "label": "Spirit Lifesteal",
+            "value": "+15%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+90"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+8"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Gain bonus Fire Rate, Spirit Power and Spirit Lifesteal by charging up when shooting heroes.",
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "+25%"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+30"
+          },
+          {
+            "label": "Spirit Lifesteal",
+            "value": "+10%"
+          },
+          {
+            "label": "Buildup Per Shot",
+            "value": "1.08%"
+          },
+          {
+            "label": "Duration",
+            "value": "15s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Haunting Shot",
+    "category": "Weapon",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Haunting Shot.png",
+    "wiki": "https://deadlock.wiki/Haunting_Shot",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": "2.5s",
+        "text": "Your next bullet applies a powerful debuff reducing the enemy's damage output, healing and movement speed. It also deals bonus spirit damage based on the target's current Health.\nThe bullet is larger and penetrates through targets.",
+        "stats": [
+          {
+            "label": "Current Health Damage",
+            "value": "10%"
+          },
+          {
+            "label": "Damage Penalty",
+            "value": "-40%"
+          },
+          {
+            "label": "Incoming Healing",
+            "value": "-40%"
+          },
+          {
+            "label": "Bullet Radius",
+            "value": "1.5m"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "4s"
+          },
+          {
+            "label": "Move Speed",
+            "value": "-32%"
+          },
+          {
+            "label": "Dash Distance",
+            "value": "-36%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Infinite Rounds",
+    "category": "Weapon",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Infinite Rounds.png",
+    "wiki": "https://deadlock.wiki/Infinite_Rounds",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Velocity",
+            "value": "+200%"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "+35%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your Bullets have a chance to become unavoidable, piercing through enemies and ignoring their Bullet Resistance.",
+        "stats": [
+          {
+            "label": "Proc Chance",
+            "value": "65%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "You have infinite ammo.",
+        "stats": []
+      }
+    ]
+  },
+  {
+    "name": "Runed Gauntlets",
+    "category": "Weapon",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Runed Gauntlets.png",
+    "wiki": "https://deadlock.wiki/Runed_Gauntlets",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Heavy Melee Distance",
+            "value": "+150%"
+          },
+          {
+            "label": "Melee Resist",
+            "value": "+50%"
+          },
+          {
+            "label": "Melee Damage",
+            "value": "+30%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "10s",
+        "text": "Pierces through parry.",
+        "stats": []
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Every time you land a heavy melee, your existing cooldowns get reduced.",
+        "stats": [
+          {
+            "label": "Cooldown Reduction on Hit",
+            "value": "16%"
+          },
+          {
+            "label": "Min Reduction",
+            "value": "4s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Extra Charge",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Extra Charge.png",
+    "wiki": "https://deadlock.wiki/Extra_Charge",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": "Adds one to your ability max charges.",
+        "stats": [
+          {
+            "label": "Bonus Ability Charges",
+            "value": "+1"
+          },
+          {
+            "label": "Bonus Spirit Power for Charged Abilities",
+            "value": "+7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Extra Spirit",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Extra Spirit.png",
+    "wiki": "https://deadlock.wiki/Extra_Spirit",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Power",
+            "value": "+10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Golden Goose Egg",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Golden Goose Egg.png",
+    "wiki": "https://deadlock.wiki/Golden_Goose_Egg",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Damage Penalty",
+            "value": "-12%"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+1m/s"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+1"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": null,
+        "text": "Hatch the egg, gaining souls and permanent buffs.\nThe value of the egg grows the longer you hold onto it.\nGain a permanent buff per 80 Souls accrued when hatched.",
+        "stats": [
+          {
+            "label": "Souls per Minute",
+            "value": "80"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mystic Burst",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Mystic Burst.png",
+    "wiki": "https://deadlock.wiki/Mystic_Burst",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Charges up over time with bonus spirit damage, causing abilities dealing more than 80 damage to deal additional damage.",
+        "stats": [
+          {
+            "label": "Damage",
+            "value": "40"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mystic Expansion",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Mystic Expansion.png",
+    "wiki": "https://deadlock.wiki/Mystic_Expansion",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Imbue an ability to increase its range and effect radius.",
+        "stats": [
+          {
+            "label": "Ability Range",
+            "value": "+20%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mystic Regeneration",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Mystic Regeneration.png",
+    "wiki": "https://deadlock.wiki/Mystic_Regeneration",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+50"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Dealing spirit damage to enemy Heroes grants you Bonus regeneration. Stacks when dealing damage to different heroes.",
+        "stats": [
+          {
+            "label": "Regeneration",
+            "value": "4 HP/s"
+          },
+          {
+            "label": "Regeneration Duration",
+            "value": "7s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rusted Barrel",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Rusted Barrel.png",
+    "wiki": "https://deadlock.wiki/Rusted_Barrel",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+60"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+0.5m/s"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "16s",
+        "text": "Target an enemy to reduce their Fire Rate and Bullet Resistance.",
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "-32%"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "-8%"
+          },
+          {
+            "label": "Cast Range",
+            "value": "32m"
+          },
+          {
+            "label": "Duration",
+            "value": "5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spirit Strike",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Spirit Strike.png",
+    "wiki": "https://deadlock.wiki/Spirit_Strike",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": "8s",
+        "text": "When you perform a Light or Heavy Melee attack against a hero, deal extra spirit damage with the attack and reduce the target's Spirit Resist.\nCooldown is 2x longer for Light Melee hits.",
+        "stats": [
+          {
+            "label": "Spirit Damage",
+            "value": "40",
+            "scaling": "+0.372 per Spirit Power"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "-6%"
+          },
+          {
+            "label": "Duration",
+            "value": "6s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Arcane Surge",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Arcane Surge.png",
+    "wiki": "https://deadlock.wiki/Arcane_Surge",
+    "built_from": [
+      "Extra Stamina"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Stamina",
+            "value": "+1"
+          },
+          {
+            "label": "Stamina Recovery",
+            "value": "+12%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "After you Dash-Jump, the next ability you use will have bonus Range, Duration, and Spirit Power.",
+        "stats": [
+          {
+            "label": "Ability Range",
+            "value": "+12%"
+          },
+          {
+            "label": "Ability Duration",
+            "value": "+15%"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+20"
+          },
+          {
+            "label": "Duration",
+            "value": "7s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bullet Resist Shredder",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Bullet Resist Shredder.png",
+    "wiki": "https://deadlock.wiki/Bullet_Resist_Shredder",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "+9%"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+9%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Reduces Bullet Resist on enemies when you deal spirit damage.",
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "-10%"
+          },
+          {
+            "label": "Duration",
+            "value": "8s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cold Front",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Cold Front.png",
+    "wiki": "https://deadlock.wiki/Cold_Front",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+6%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "25s",
+        "text": "Release an expanding ice blast that deals spirit damage and Slows targets it hits.",
+        "stats": [
+          {
+            "label": "Damage",
+            "value": "95",
+            "scaling": "+0.465 per Spirit Power"
+          },
+          {
+            "label": "Move Speed",
+            "value": "-48%"
+          },
+          {
+            "label": "Duration",
+            "value": "4s"
+          },
+          {
+            "label": "End Radius",
+            "value": "10m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Compress Cooldown",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Compress Cooldown.png",
+    "wiki": "https://deadlock.wiki/Compress_Cooldown",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Imbue an ability to reduce its Cooldown.",
+        "stats": [
+          {
+            "label": "Ability Cooldown Reduction",
+            "value": "+18%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Duration Extender",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Duration Extender.png",
+    "wiki": "https://deadlock.wiki/Duration_Extender",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Imbue an ability to increase its Duration.",
+        "stats": [
+          {
+            "label": "Ability Duration",
+            "value": "+22%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Improved Spirit",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Improved Spirit.png",
+    "wiki": "https://deadlock.wiki/Improved_Spirit",
+    "built_from": [
+      "Extra Spirit"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Power",
+            "value": "+18"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+1.5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mystic Slow",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Mystic Slow.png",
+    "wiki": "https://deadlock.wiki/Mystic_Slow",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+50"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+0.75m/s"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "When the target takes spirit damage, they have their Move Speed reduced.",
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "-24%"
+          },
+          {
+            "label": "Dash Distance",
+            "value": "-12%"
+          },
+          {
+            "label": "Duration",
+            "value": "2s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mystic Vulnerability",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Mystic Vulnerability.png",
+    "wiki": "https://deadlock.wiki/Mystic_Vulnerability",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+8%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "When an enemy takes spirit damage, they have their spirit resist reduced.",
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "-8%"
+          },
+          {
+            "label": "Duration",
+            "value": "7s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Quicksilver Reload",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Quicksilver Reload.png",
+    "wiki": "https://deadlock.wiki/Quicksilver_Reload",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your imbued ability charges up over time with bonus spirit damage, bonus fire rate, and reloads bullets on use.",
+        "stats": [
+          {
+            "label": "Damage",
+            "value": "44",
+            "scaling": "+0.16 per Spirit Power"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "+10%"
+          },
+          {
+            "label": "Bullets Reloaded",
+            "value": "100%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Slowing Hex",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Slowing Hex.png",
+    "wiki": "https://deadlock.wiki/Slowing_Hex",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Sprint Speed",
+            "value": "+0.5m/s"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "29s",
+        "text": "Slows movement of enemy target. Also Silences their movement-based items and abilities.\nIncreases the target's gravity.\nDoes not affect target's stamina usage.",
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "-16%"
+          },
+          {
+            "label": "Dash Distance",
+            "value": "-26%"
+          },
+          {
+            "label": "Cast Range",
+            "value": "25m"
+          },
+          {
+            "label": "Duration",
+            "value": "3.5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spirit Sap",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Spirit Sap.png",
+    "wiki": "https://deadlock.wiki/Spirit_Sap",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+50"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "22s",
+        "text": "Target an enemy to reduce their Spirit Resist and Spirit Power.",
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "-9%"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "-30"
+          },
+          {
+            "label": "Duration",
+            "value": "12s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "35m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Suppressor",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Suppressor.png",
+    "wiki": "https://deadlock.wiki/Suppressor",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Power",
+            "value": "+6"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "+8%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "When you deal spirit damage to enemies, you also reduce their Fire Rate.",
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "-28%"
+          },
+          {
+            "label": "Duration",
+            "value": "4.5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Decay",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Decay.png",
+    "wiki": "https://deadlock.wiki/Decay",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Power",
+            "value": "+8"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+65"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "30s",
+        "text": "Inflict damage over time to a target, dealing damage based on their current health.\nDecay's damage is non-lethal and does not apply item procs.",
+        "stats": [
+          {
+            "label": "Bleed Damage",
+            "value": "1.95% DPS",
+            "scaling": "+0.003 per Spirit Power"
+          },
+          {
+            "label": "Incoming Healing",
+            "value": "-55%"
+          },
+          {
+            "label": "Cast Range",
+            "value": "20m",
+            "scaling": "+0.1 per Spirit Power"
+          },
+          {
+            "label": "Duration",
+            "value": "12s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Disarming Hex",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Disarming Hex.png",
+    "wiki": "https://deadlock.wiki/Disarming_Hex",
+    "built_from": [
+      "Rusted Barrel"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+75"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+0.75m/s"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "16s",
+        "text": "Disarms enemy target and reduces their Bullet Resist.",
+        "stats": [
+          {
+            "label": "Duration",
+            "value": "4.25s"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "-13%"
+          },
+          {
+            "label": "Cast Range",
+            "value": "32m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Greater Expansion",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Greater Expansion.png",
+    "wiki": "https://deadlock.wiki/Greater_Expansion",
+    "built_from": [
+      "Mystic Expansion"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Increases the range and effect radius of your abilities and items.",
+        "stats": [
+          {
+            "label": "Ability Range",
+            "value": "+30%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Knockdown",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Knockdown.png",
+    "wiki": "https://deadlock.wiki/Knockdown",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+75"
+          },
+          {
+            "label": "Ability Range",
+            "value": "+5%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "35s",
+        "text": "Apply a Stun after 2s. Stun duration is increased against airborne targets.\nIncreases the target's gravity for the duration of the stun.",
+        "stats": [
+          {
+            "label": "Stun Duration",
+            "value": "0.5s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "45m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Radiant Regeneration",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Radiant Regeneration.png",
+    "wiki": "https://deadlock.wiki/Radiant_Regeneration",
+    "built_from": [
+      "Mystic Regeneration"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+90"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Dealing spirit damage to enemy Heroes grants you Bonus regeneration. Stacks when dealing damage to different heroes.",
+        "stats": [
+          {
+            "label": "Regeneration",
+            "value": "4 HP/s",
+            "scaling": "+0.025 per Spirit Power"
+          },
+          {
+            "label": "Regeneration Duration",
+            "value": "7s"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "6s",
+        "text": "While in-combat, Heal and gain bonus Movement Speed for a short duration when you cast an ability.",
+        "stats": [
+          {
+            "label": "Healing on Ability Cast",
+            "value": "40",
+            "scaling": "+1.4 per boon"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+1.75m/s"
+          },
+          {
+            "label": "Duration",
+            "value": "3s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rapid Recharge",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Rapid Recharge.png",
+    "wiki": "https://deadlock.wiki/Rapid_Recharge",
+    "built_from": [
+      "Extra Charge"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Ability Charges",
+            "value": "+2"
+          },
+          {
+            "label": "Faster Time Between Charges",
+            "value": "+30%"
+          },
+          {
+            "label": "Cooldown Reduction For Charged Abilities",
+            "value": "+14%"
+          },
+          {
+            "label": "Bonus Spirit Power for Charged Abilities",
+            "value": "+14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Silence Wave",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Silence Wave.png",
+    "wiki": "https://deadlock.wiki/Silence_Wave",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+90"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "42s",
+        "text": "Launch an expanding projectile which Silences enemies for a short duration and deals impact damage.\nSilence does not interrupt channeling abilities.",
+        "stats": [
+          {
+            "label": "Duration",
+            "value": "3s"
+          },
+          {
+            "label": "Damage",
+            "value": "75",
+            "scaling": "+0.7 per Spirit Power"
+          },
+          {
+            "label": "Cast Range",
+            "value": "40m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spirit Snatch",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Spirit Snatch.png",
+    "wiki": "https://deadlock.wiki/Spirit_Snatch",
+    "built_from": [
+      "Spirit Strike"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Melee Damage",
+            "value": "+7%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+75"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "6s",
+        "text": "When you perform a Light or Heavy Melee attack against a hero, the attack deals extra spirit damage and steals Spirit Resist and Spirit Power.\nEffects are reduced by 30% for Light Melee hits.",
+        "stats": [
+          {
+            "label": "Spirit Damage",
+            "value": "50",
+            "scaling": "+0.84 per Spirit Power"
+          },
+          {
+            "label": "Spirit Resist Gained",
+            "value": "12%"
+          },
+          {
+            "label": "Spirit Power Gained",
+            "value": "25"
+          },
+          {
+            "label": "Duration",
+            "value": "10s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Superior Cooldown",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Superior Cooldown.png",
+    "wiki": "https://deadlock.wiki/Superior_Cooldown",
+    "built_from": [
+      "Compress Cooldown"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Out of Combat Regen",
+            "value": "+4"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Reduces the Cooldown of your abilities.",
+        "stats": [
+          {
+            "label": "Ability Cooldown Reduction",
+            "value": "+20%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Superior Duration",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Superior Duration.png",
+    "wiki": "https://deadlock.wiki/Superior_Duration",
+    "built_from": [
+      "Duration Extender"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "+8%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Increases the duration of your abilities and items.",
+        "stats": [
+          {
+            "label": "Ability Duration",
+            "value": "+28%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Surge of Power",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Surge of Power.png",
+    "wiki": "https://deadlock.wiki/Surge_of_Power",
+    "built_from": [
+      "Extra Spirit"
+    ],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": "14s",
+        "text": "Imbue an ability with permanent Spirit Power. When that ability is used, gain bonus Move Speed and maintain full speed while attacking.",
+        "stats": [
+          {
+            "label": "Imbued Ability Spirit Power",
+            "value": "+28"
+          },
+          {
+            "label": "Fire Rate Bonus",
+            "value": "20%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+1.75m/s"
+          },
+          {
+            "label": "Move Speed Duration",
+            "value": "8s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tankbuster",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Tankbuster.png",
+    "wiki": "https://deadlock.wiki/Tankbuster",
+    "built_from": [
+      "Mystic Burst"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+50"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Charges up over time with bonus spirit damage, causing abilities dealing more than 165 damage to deal additional damage. Ignores Spirit Resistance.",
+        "stats": [
+          {
+            "label": "Damage",
+            "value": "40"
+          },
+          {
+            "label": "Current Health Damage",
+            "value": "7.5%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Torment Pulse",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Torment Pulse.png",
+    "wiki": "https://deadlock.wiki/Torment_Pulse",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+100"
+          },
+          {
+            "label": "Melee Resist",
+            "value": "+22%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "1.4s",
+        "text": "Periodically deals spirit damage to the closest two enemies nearby.",
+        "stats": [
+          {
+            "label": "Pulse Damage",
+            "value": "25",
+            "scaling": "+0.23 per Spirit Power"
+          },
+          {
+            "label": "Pulse Radius",
+            "value": "9m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Arctic Blast",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Arctic Blast.png",
+    "wiki": "https://deadlock.wiki/Arctic_Blast",
+    "built_from": [
+      "Cold Front"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "24s",
+        "text": "Release an expanding ice blast that deals spirit damage, Freezing and then Slowing targets it hits.\nSlowed targets have their stamina regen frozen",
+        "stats": [
+          {
+            "label": "Damage",
+            "value": "175",
+            "scaling": "+0.6975 per Spirit Power"
+          },
+          {
+            "label": "Freeze Duration",
+            "value": "1s"
+          },
+          {
+            "label": "End Radius",
+            "value": "16m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Boundless Spirit",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Boundless Spirit.png",
+    "wiki": "https://deadlock.wiki/Boundless_Spirit",
+    "built_from": [
+      "Improved Spirit"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Power",
+            "value": "+15%"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+30"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+75"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cursed Relic",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Cursed Relic.png",
+    "wiki": "https://deadlock.wiki/Cursed_Relic",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "55s",
+        "text": "Curses an enemy - interrupting, Silencing, Disarming, and preventing item usage. Removes all non-ultimate buffs.\nYour own Damage Output is reduced for the duration.",
+        "stats": [
+          {
+            "label": "Duration",
+            "value": "3.25s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "20m"
+          },
+          {
+            "label": "Damage Penalty",
+            "value": "-25%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Echo Shard",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Echo Shard.png",
+    "wiki": "https://deadlock.wiki/Echo_Shard",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+5%"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "+5%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "30s",
+        "text": "Reset the cooldown of the imbued non-ultimate ability.\nThis item's cooldown is increased by the cooldown of the imbued ability.",
+        "stats": [
+          {
+            "label": "Imbued Ability Cooldown",
+            "value": "100%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Escalating Exposure",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Escalating Exposure.png",
+    "wiki": "https://deadlock.wiki/Escalating_Exposure",
+    "built_from": [
+      "Mystic Vulnerability"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "-8%"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "+17%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "0.7s",
+        "text": "Dealing spirit damage applies a stacking Spirit Amp that increases your spirit damage to the target.",
+        "stats": [
+          {
+            "label": "Spirit Amp per Stack",
+            "value": "+4.5%"
+          },
+          {
+            "label": "Max Stacks",
+            "value": "12"
+          },
+          {
+            "label": "Duration",
+            "value": "12s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ethereal Shift",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Ethereal Shift.png",
+    "wiki": "https://deadlock.wiki/Ethereal_Shift",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": null,
+        "text": "Instantly enter a void state and become Invulnerable for a short duration.",
+        "stats": [
+          {
+            "label": "Duration",
+            "value": "4s"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "37s",
+        "text": "Afterwards, gain a variety of temporary buffs:",
+        "stats": [
+          {
+            "label": "Spirit Power",
+            "value": "+20"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "+30%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+3m/s"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Focus Lens",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Focus Lens.png",
+    "wiki": "https://deadlock.wiki/Focus_Lens",
+    "built_from": [
+      "Spirit Sap"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "40s",
+        "text": "Target an enemy to Silence them. A portion of all damage dealt during the silence gets applied to the target when the silence wears off.",
+        "stats": [
+          {
+            "label": "Duration",
+            "value": "4.5s"
+          },
+          {
+            "label": "Damage On Expire",
+            "value": "35%"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "-9%"
+          },
+          {
+            "label": "Resist Reduction Duration",
+            "value": "12s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "25m"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "-30"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lightning Scroll",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Lightning Scroll.png",
+    "wiki": "https://deadlock.wiki/Lightning_Scroll",
+    "built_from": [
+      "Mystic Slow"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "-24%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+50"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+0.75m/s"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Damage from your ultimate applies a stun and deals bonus spirit damage after a short delay.",
+        "stats": [
+          {
+            "label": "Stun Duration",
+            "value": "0.75s"
+          },
+          {
+            "label": "Damage",
+            "value": "150",
+            "scaling": "+0.35 per Spirit Power"
+          },
+          {
+            "label": "Delay Before Effect",
+            "value": "3s"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "This effect can only trigger once per target per ultimate.",
+        "stats": []
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Mystic Slow effects",
+        "stats": []
+      }
+    ]
+  },
+  {
+    "name": "Magic Carpet",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Magic Carpet.png",
+    "wiki": "https://deadlock.wiki/Magic_Carpet",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Ability Duration",
+            "value": "+15%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+125"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+14"
+          },
+          {
+            "label": "Gravity Scale",
+            "value": "-15%"
+          },
+          {
+            "label": "Air Control",
+            "value": "+25%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "32s",
+        "text": "Summon a Magic Carpet that will fly you away. While flying you are immune to slows and doing any action will dismiss the carpet.\nCannot use abilities while the carpet is being summoned.",
+        "stats": [
+          {
+            "label": "Duration",
+            "value": "12s"
+          },
+          {
+            "label": "Flying Speed",
+            "value": "7m/s"
+          },
+          {
+            "label": "Summon Duration",
+            "value": "1.3s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mercurial Magnum",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Mercurial Magnum.png",
+    "wiki": "https://deadlock.wiki/Mercurial_Magnum",
+    "built_from": [
+      "Quicksilver Reload"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Max Ammo",
+            "value": "+20%"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+7"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your imbued ability charges up over time with bonus spirit damage, bonus fire rate, and reloads bullets on use. Until your next reload, your bullets deal bonus spirit damage based on your Spirit Power.",
+        "stats": [
+          {
+            "label": "Base Bullet Damage",
+            "value": "+20%",
+            "scaling": "+0.38 per Spirit Power"
+          },
+          {
+            "label": "Damage",
+            "value": "60",
+            "scaling": "+0.16 per Spirit Power"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "+22%"
+          },
+          {
+            "label": "Bullets Reloaded",
+            "value": "100%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mystic Reverb",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Mystic Reverb.png",
+    "wiki": "https://deadlock.wiki/Mystic_Reverb",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Lifesteal",
+            "value": "+8%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "6.25s",
+        "text": "Imbue an ability with Lifesteal and to apply slow on a hit target and deal an additional percentage of the damage dealt to enemies around the target after a short delay.",
+        "stats": [
+          {
+            "label": "Damage",
+            "value": "50%"
+          },
+          {
+            "label": "Imbued Lifesteal",
+            "value": "+22%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "-32%"
+          },
+          {
+            "label": "Radius",
+            "value": "16m"
+          },
+          {
+            "label": "Delay Duration",
+            "value": "3s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Refresher",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Refresher.png",
+    "wiki": "https://deadlock.wiki/Refresher",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "300s",
+        "text": "Reset the cooldown of all your abilities and restore all your charges.",
+        "stats": []
+      }
+    ]
+  },
+  {
+    "name": "Scourge",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Scourge.png",
+    "wiki": "https://deadlock.wiki/Scourge",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+100"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "35s",
+        "text": "Apply Spirit Resist, Debuff Resist and an aura on a friendly target that deals damage to enemies proportional to their max health. Existing debuffs on the target are reduced.\nCan be self cast.",
+        "stats": [
+          {
+            "label": "Max Health per second",
+            "value": "2.3%",
+            "scaling": "+0.0055 per Spirit Power"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "+40%"
+          },
+          {
+            "label": "Debuff Resist",
+            "value": "+20%"
+          },
+          {
+            "label": "Duration",
+            "value": "10s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "35m"
+          },
+          {
+            "label": "Aura Radius",
+            "value": "10m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spirit Burn",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Spirit Burn.png",
+    "wiki": "https://deadlock.wiki/Spirit_Burn",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Ability Range",
+            "value": "+6%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Dealing significant spirit damage to an enemy within 5s causes an explosion dealing damage and a burn to that enemy. While burning, enemies take damage over time and receive reduced healing.\nThe cooldown is per enemy, so each target can only be burned once per cooldown. Deals half-damage on non-heroes.",
+        "stats": [
+          {
+            "label": "Damage Threshold",
+            "value": "500"
+          },
+          {
+            "label": "Explosion Damage",
+            "value": "50"
+          },
+          {
+            "label": "Damage Per Second",
+            "value": "24",
+            "scaling": "+0.06 per Spirit Power"
+          },
+          {
+            "label": "Immunity Duration",
+            "value": "20s"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "7s"
+          },
+          {
+            "label": "Incoming Healing",
+            "value": "-70%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Transcendent Cooldown",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Transcendent Cooldown.png",
+    "wiki": "https://deadlock.wiki/Transcendent_Cooldown",
+    "built_from": [
+      "Superior Cooldown"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Out of Combat Regen",
+            "value": "+4"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Reduces the Cooldown of your abilities and items.",
+        "stats": [
+          {
+            "label": "Ability Cooldown Reduction",
+            "value": "+25%"
+          },
+          {
+            "label": "Item Cooldown Reduction",
+            "value": "+25%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vortex Web",
+    "category": "Spirit",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Vortex Web.png",
+    "wiki": "https://deadlock.wiki/Vortex_Web",
+    "built_from": [
+      "Slowing Hex"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Ability Range",
+            "value": "+8%"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+0.75m/s"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "42s",
+        "text": "Throw a vacuum grenade, pulling all enemies into a small area and applying Slowing Hex.\nAlt Cast to Target Unit Directly.",
+        "stats": [
+          {
+            "label": "Tether Duration",
+            "value": "0.5s"
+          },
+          {
+            "label": "Capture Radius",
+            "value": "12m"
+          },
+          {
+            "label": "Move Speed",
+            "value": "-28%"
+          },
+          {
+            "label": "Duration",
+            "value": "4s"
+          },
+          {
+            "label": "Dash Distance",
+            "value": "-36%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Frostbite Charm",
+    "category": "Spirit",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Frostbite Charm.png",
+    "wiki": "https://deadlock.wiki/Frostbite_Charm",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "10s",
+        "text": "Imbued ability has its Cooldown reduced and gains Spirit Power. When the ability deals damage, freeze the target and apply bonus damage.\nCooldown is per target.",
+        "stats": [
+          {
+            "label": "Imbued Ability Cooldown Reduction",
+            "value": "+50%"
+          },
+          {
+            "label": "Imbued Ability Spirit Power",
+            "value": "+70"
+          },
+          {
+            "label": "Damage",
+            "value": "200"
+          },
+          {
+            "label": "Freeze Duration",
+            "value": "1s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mystic Conduit",
+    "category": "Spirit",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Mystic Conduit.png",
+    "wiki": "https://deadlock.wiki/Mystic_Conduit",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Provides yourself and allies with a powerful spirit focused aura. Has reduced values on allies.",
+        "stats": [
+          {
+            "label": "Ability Range",
+            "value": "+40%"
+          },
+          {
+            "label": "Ability Cooldown Reduction",
+            "value": "+40%"
+          },
+          {
+            "label": "Ally Percentage",
+            "value": "+50%"
+          },
+          {
+            "label": "Radius",
+            "value": "25m"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "25s",
+        "text": "Dealing significant Damage to an enemy Hero within 5s causes you to heal yourself and nearby allies.",
+        "stats": [
+          {
+            "label": "Heal Amount",
+            "value": "700"
+          },
+          {
+            "label": "Heal Radius",
+            "value": "35m"
+          },
+          {
+            "label": "Damage Threshold",
+            "value": "300"
+          },
+          {
+            "label": "Damage Threshold Window",
+            "value": "5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mystical Piano",
+    "category": "Spirit",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Mystical Piano.png",
+    "wiki": "https://deadlock.wiki/Mystical_Piano",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "23s",
+        "text": "After a short delay, enemies in the target area will be stunned and have their stamina depleted. After the stun they will be temporarily dazed.",
+        "stats": [
+          {
+            "label": "Stun Duration",
+            "value": "2s"
+          },
+          {
+            "label": "Daze Duration",
+            "value": "2s"
+          },
+          {
+            "label": "Stun Delay",
+            "value": "1.7s"
+          },
+          {
+            "label": "Radius",
+            "value": "12m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Omnicharge Signet",
+    "category": "Spirit",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Omnicharge Signet.png",
+    "wiki": "https://deadlock.wiki/Omnicharge_Signet",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Faster Time Between Charges",
+            "value": "+70%"
+          },
+          {
+            "label": "Cooldown Reduction For Charged Abilities",
+            "value": "+30%"
+          },
+          {
+            "label": "Bonus Spirit Power for Charged Abilities",
+            "value": "+50"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Imbue any active non-ultimate ability with Bonus Ability Charges. Already charged abilities receive more bonus charges.",
+        "stats": [
+          {
+            "label": "Bonus Ability Charges",
+            "value": "+4"
+          },
+          {
+            "label": "Non Charged Ability",
+            "value": "+2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Prism Blast",
+    "category": "Spirit",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Prism Blast.png",
+    "wiki": "https://deadlock.wiki/Prism_Blast",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "40s",
+        "text": "You enter a void state and become untargetable and invincible for a short duration, during which lasers blast out and rotate around you.",
+        "stats": [
+          {
+            "label": "Damage Per Second",
+            "value": "270",
+            "scaling": "+1.75 per Spirit Power"
+          },
+          {
+            "label": "Duration",
+            "value": "6s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Shrink Ray",
+    "category": "Spirit",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Shrink Ray.png",
+    "wiki": "https://deadlock.wiki/Shrink_Ray",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "30s",
+        "text": "Reduces Model Size and grants Move Speed to the target. Allows usage of tunnels in this mode. Can be self-cast.",
+        "stats": [
+          {
+            "label": "Model Scale",
+            "value": "-50%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+5m/s"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "+20%"
+          },
+          {
+            "label": "Shrink Duration",
+            "value": "60s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "40m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Unstable Concoction",
+    "category": "Spirit",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Unstable Concoction.png",
+    "wiki": "https://deadlock.wiki/Unstable_Concoction",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "25s",
+        "text": "Consume a concoction that grants you Unstoppable and increased speed, health, spirit and weapon damage. After a short duration you die and explode, stunning nearby enemies and dealing damage based on your maximum health. Dying this way reduces your respawn time by 50%.",
+        "stats": [
+          {
+            "label": "Max Health Damage",
+            "value": "30%"
+          },
+          {
+            "label": "Stun Duration",
+            "value": "3s"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+10m/s"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+3000"
+          },
+          {
+            "label": "Duration",
+            "value": "4s"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+150%"
+          },
+          {
+            "label": "Radius",
+            "value": "22m"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+150"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Extra Health",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Extra Health.png",
+    "wiki": "https://deadlock.wiki/Extra_Health",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+210"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Extra Regen",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Extra Regen.png",
+    "wiki": "https://deadlock.wiki/Extra_Regen",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Health Regen",
+            "value": "+2.5"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+1.5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Extra Stamina",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Extra Stamina.png",
+    "wiki": "https://deadlock.wiki/Extra_Stamina",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Stamina",
+            "value": "+1"
+          },
+          {
+            "label": "Stamina Recovery",
+            "value": "+12%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Grit",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Grit.png",
+    "wiki": "https://deadlock.wiki/Grit",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Out of Combat Regen",
+            "value": "+1"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "60s",
+        "text": "Gain a Barrier for a short duration.",
+        "stats": [
+          {
+            "label": "Barrier",
+            "value": "200"
+          },
+          {
+            "label": "Barrier Duration",
+            "value": "4s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Healing Rite",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Healing Rite.png",
+    "wiki": "https://deadlock.wiki/Healing_Rite",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "70s",
+        "text": "Grant Regen and Sprint Speed to the target. Gets dispelled if you take damage from enemy players or objectives. Can be self-cast.",
+        "stats": [
+          {
+            "label": "Total HP Regen",
+            "value": "300",
+            "scaling": "+1.1 per Spirit Power"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+2m/s"
+          },
+          {
+            "label": "Regen Duration",
+            "value": "20s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "30m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Melee Lifesteal",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Melee Lifesteal.png",
+    "wiki": "https://deadlock.wiki/Melee_Lifesteal",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Melee Damage",
+            "value": "+12%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "8s",
+        "text": "Your next Melee attack heals you.\nThis heal is 30% effective vs non-heroes.\nCooldown is 1.5x as long for Light Melee hits.",
+        "stats": [
+          {
+            "label": "Heal on Melee Hit",
+            "value": "100"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rebuttal",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Rebuttal.png",
+    "wiki": "https://deadlock.wiki/Rebuttal",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Parry Cooldown",
+            "value": "-1.25s"
+          },
+          {
+            "label": "Melee Resist",
+            "value": "+18%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+75"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "On a successful Parry against an enemy Hero, Heal yourself for the damage parried and returns that damage to the target, and temporarily gain increased damage.",
+        "stats": [
+          {
+            "label": "Bonus Damage",
+            "value": "+30%"
+          },
+          {
+            "label": "Damage Parried as Heal",
+            "value": "100%"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "6s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Sprint Boots",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 1,
+    "souls": 800,
+    "icon": "icons/Sprint Boots.png",
+    "wiki": "https://deadlock.wiki/Sprint_Boots",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Sprint Speed",
+            "value": "+2m/s"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Battle Vest",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Battle Vest.png",
+    "wiki": "https://deadlock.wiki/Battle_Vest",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "+18%"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+3"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "While you are above 65% health, gain weapon damage and bonus fire rate.",
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+22%"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "+7%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bullet Lifesteal",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Bullet Lifesteal.png",
+    "wiki": "https://deadlock.wiki/Bullet_Lifesteal_(item)",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Lifesteal",
+            "value": "+15%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+90"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+10%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Debuff Reducer",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Debuff Reducer.png",
+    "wiki": "https://deadlock.wiki/Debuff_Reducer",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+90"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Reduces the duration of all negative effects applied to you.",
+        "stats": [
+          {
+            "label": "Debuff Resist",
+            "value": "+25%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Enchanter's Emblem",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Enchanter's Emblem.png",
+    "wiki": "https://deadlock.wiki/Enchanter%27s_Emblem",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+18%"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+2"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "While you are above 65% health, gain bonus Spirit and Cooldown Reduction.",
+        "stats": [
+          {
+            "label": "Spirit Power",
+            "value": "+15"
+          },
+          {
+            "label": "Ability Cooldown Reduction",
+            "value": "+5%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Enduring Speed",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Enduring Speed.png",
+    "wiki": "https://deadlock.wiki/Enduring_Speed",
+    "built_from": [
+      "Sprint Boots"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "+2m/s"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+2"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Reduces the effect of enemy Move Speed penalties.",
+        "stats": [
+          {
+            "label": "Slow Resist",
+            "value": "+25%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Guardian Ward",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Guardian Ward.png",
+    "wiki": "https://deadlock.wiki/Guardian_Ward",
+    "built_from": [
+      "Grit"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Ability Range",
+            "value": "+8%"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+1.5"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "60s",
+        "text": "Provide the target with a Barrier and temporary Move Speed.\nCan be self-cast.\nCooldown is reduced by half when cast on someone else.",
+        "stats": [
+          {
+            "label": "Barrier",
+            "value": "250"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+2.75m/s"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "6s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "40m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Healbane",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Healbane.png",
+    "wiki": "https://deadlock.wiki/Healbane",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Power",
+            "value": "+7"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your spirit damage reduces the enemy's Incoming Healing. If an enemy hero dies under this effect, you receive a large heal.",
+        "stats": [
+          {
+            "label": "Incoming Healing",
+            "value": "-35%"
+          },
+          {
+            "label": "Heal On Hero Kill",
+            "value": "170",
+            "scaling": "+3 per boon"
+          },
+          {
+            "label": "Duration",
+            "value": "8s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Healing Booster",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Healing Booster.png",
+    "wiki": "https://deadlock.wiki/Healing_Booster",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Out of Combat Regen",
+            "value": "+2"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Increases the effectiveness of your healing.",
+        "stats": [
+          {
+            "label": "Outgoing Healing",
+            "value": "+20%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Reactive Barrier",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Reactive Barrier.png",
+    "wiki": "https://deadlock.wiki/Reactive_Barrier",
+    "built_from": [
+      "Grit"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Out of Combat Regen",
+            "value": "+1"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "55s",
+        "text": "Gain a Barrier when you are Stunned, Chained, Immobilized, Slept or Silenced.",
+        "stats": [
+          {
+            "label": "Barrier",
+            "value": "325",
+            "scaling": "+1.8 per Spirit Power"
+          },
+          {
+            "label": "Duration",
+            "value": "10s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Restorative Locket",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Restorative Locket.png",
+    "wiki": "https://deadlock.wiki/Restorative_Locket",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+8%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "20s",
+        "text": "When an enemy uses an ability within 32m range from you, store one Restoration Stack.\nConsume all stacks to heal yourself and replenish up to 3 stamina based on how many stacks you have.",
+        "stats": [
+          {
+            "label": "Heal Per Stack",
+            "value": "16",
+            "scaling": "+0.45 per boon"
+          },
+          {
+            "label": "Max Stacks",
+            "value": "25"
+          },
+          {
+            "label": "Max Stamina Restore",
+            "value": "3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Return Fire",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Return Fire.png",
+    "wiki": "https://deadlock.wiki/Return_Fire",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "23s",
+        "text": "Automatically fire a bullet towards any attacker who damages you with their abilities or weapon.",
+        "stats": [
+          {
+            "label": "Bullet Damage Returned",
+            "value": "65%"
+          },
+          {
+            "label": "Spirit Damage Returned",
+            "value": "25%"
+          },
+          {
+            "label": "Duration",
+            "value": "6.5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spirit Lifesteal",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Spirit Lifesteal.png",
+    "wiki": "https://deadlock.wiki/Spirit_Lifesteal_(item)",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Lifesteal",
+            "value": "+15%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+90"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spirit Shielding",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Spirit Shielding.png",
+    "wiki": "https://deadlock.wiki/Spirit_Shielding",
+    "built_from": [
+      "Grit"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Out of Combat Regen",
+            "value": "+2.5"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "45s",
+        "text": "Gain a Barrier whenever you take significant spirit damage from enemy Heroes in a small time frame.",
+        "stats": [
+          {
+            "label": "Barrier",
+            "value": "300",
+            "scaling": "+5 per boon"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "+15%"
+          },
+          {
+            "label": "Damage Threshold",
+            "value": "225"
+          },
+          {
+            "label": "Time Frame",
+            "value": "3.5s"
+          },
+          {
+            "label": "Barrier Duration",
+            "value": "8s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Trophy Collector",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Trophy Collector.png",
+    "wiki": "https://deadlock.wiki/Trophy_Collector",
+    "built_from": [
+      "Sprint Boots"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Damage vs. NPCs",
+            "value": "-15%"
+          },
+          {
+            "label": "Sprint Speed",
+            "value": "+2m/s"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+2"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Whenever you score an assist or kill, gain extra sprint, ability range and passive soul generation. This effect stacks and persists through death.",
+        "stats": [
+          {
+            "label": "Sprint Speed per Stack",
+            "value": "0.15m/s"
+          },
+          {
+            "label": "Ability Range per Stack",
+            "value": "0.75%"
+          },
+          {
+            "label": "Souls per Minute",
+            "value": "16"
+          },
+          {
+            "label": "Max Stacks",
+            "value": "16"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Weapon Shielding",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 2,
+    "souls": 1600,
+    "icon": "icons/Weapon Shielding.png",
+    "wiki": "https://deadlock.wiki/Weapon_Shielding",
+    "built_from": [
+      "Grit"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Out of Combat Regen",
+            "value": "+2.5"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "35s",
+        "text": "Gain a Barrier whenever you take significant weapon damage from enemy Heroes in a small time frame.",
+        "stats": [
+          {
+            "label": "Barrier",
+            "value": "300",
+            "scaling": "+5 per boon"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "+18%"
+          },
+          {
+            "label": "Damage Threshold",
+            "value": "250"
+          },
+          {
+            "label": "Time Frame",
+            "value": "4s"
+          },
+          {
+            "label": "Barrier Duration",
+            "value": "8s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bullet Resilience",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Bullet Resilience.png",
+    "wiki": "https://deadlock.wiki/Bullet_Resilience",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "+35%"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+5"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "When below 50% health, gain additional Bullet Resist.",
+        "stats": [
+          {
+            "label": "Health Threshold",
+            "value": "50%"
+          },
+          {
+            "label": "Bullet Resist at Low Health",
+            "value": "15%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Counterspell",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Counterspell.png",
+    "wiki": "https://deadlock.wiki/Counterspell",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+50"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+5"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "23s",
+        "text": "Your next parry protects you from the damage and effects of enemy abilities and items. On a successful spell parry heal and gain move speed and Spirit.",
+        "stats": [
+          {
+            "label": "Heal on Success",
+            "value": "150"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+20"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+1.75m/s"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "6s"
+          },
+          {
+            "label": "Spell Parry Duration",
+            "value": "0.8s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Dispel Magic",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Dispel Magic.png",
+    "wiki": "https://deadlock.wiki/Dispel_Magic",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "52s",
+        "text": "Purge all non-ultimate negative effects currently applied to you. If any effects were removed, heal yourself and gain a move speed bonus.\nCannot be used while Stunned or Slept.",
+        "stats": [
+          {
+            "label": "Heal Amount",
+            "value": "250"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+2m/s"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "3s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fortitude",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Fortitude.png",
+    "wiki": "https://deadlock.wiki/Fortitude",
+    "built_from": [
+      "Extra Health"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+375"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "After not taking damage for a period, gain health regen.",
+        "stats": [
+          {
+            "label": "Restore Delay",
+            "value": "+10s"
+          },
+          {
+            "label": "Max Health Regen",
+            "value": "+2.25%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "When you are above 75% health, you have bonus Move Speed.",
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "+1.5m/s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Fury Trance",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Fury Trance.png",
+    "wiki": "https://deadlock.wiki/Fury_Trance",
+    "built_from": [
+      "Bullet Lifesteal"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Lifesteal",
+            "value": "+15%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+100"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "18s",
+        "text": "Grants Fire Rate, Spirit Resistance and Move Speed, and removes the Move Speed penalty while shooting, but Silences you and disables stamina usage and regeneration.",
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "32%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+1.5m/s"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "+40%"
+          },
+          {
+            "label": "Duration",
+            "value": "6.5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Healing Nova",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Healing Nova.png",
+    "wiki": "https://deadlock.wiki/Healing_Nova",
+    "built_from": [
+      "Healing Rite"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Ability Range",
+            "value": "+5%"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+8"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "60s",
+        "text": "Heal yourself and nearby allies.",
+        "stats": [
+          {
+            "label": "Total HP Regen",
+            "value": "325",
+            "scaling": "+1.25 per Spirit Power"
+          },
+          {
+            "label": "Regen Duration",
+            "value": "2s"
+          },
+          {
+            "label": "Aura Radius",
+            "value": "18m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lifestrike",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Lifestrike.png",
+    "wiki": "https://deadlock.wiki/Lifestrike",
+    "built_from": [
+      "Melee Lifesteal"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Melee Damage",
+            "value": "+16%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+125"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "4s",
+        "text": "Your Melee Attack applies Movement Slow and heals you for a percentage of the Melee Damage dealt plus a fixed amount.\nThis heal is 40% effective vs non-heroes.\nCooldown is 1.5x as long for Light Melee hits.",
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "-48%"
+          },
+          {
+            "label": "Heal on Melee Hit",
+            "value": "120",
+            "scaling": "+1.75 per boon"
+          },
+          {
+            "label": "Melee Hit Heal",
+            "value": "35%",
+            "scaling": "+0.5 per boon"
+          },
+          {
+            "label": "Slow Duration",
+            "value": "2.5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Majestic Leap",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Majestic Leap.png",
+    "wiki": "https://deadlock.wiki/Majestic_Leap",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "45s",
+        "text": "Launch yourself high into the air and grant yourself a Barrier. While in the air, you can use the active again to drop down faster.\nCannot be used for 5s if attacked by enemy Hero.",
+        "stats": [
+          {
+            "label": "Barrier",
+            "value": "200",
+            "scaling": "+12 per boon"
+          },
+          {
+            "label": "Interrupt Cooldown",
+            "value": "5s"
+          },
+          {
+            "label": "Barrier Duration",
+            "value": "8s"
+          },
+          {
+            "label": "Air Control",
+            "value": "+50%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Metal Skin",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Metal Skin.png",
+    "wiki": "https://deadlock.wiki/Metal_Skin",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "+12%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "24s",
+        "text": "Become immune to bullets.",
+        "stats": [
+          {
+            "label": "Active Movespeed Penalty",
+            "value": "-1.5m/s"
+          },
+          {
+            "label": "Gravity Scale",
+            "value": "20%"
+          },
+          {
+            "label": "Dash Distance",
+            "value": "-20%"
+          },
+          {
+            "label": "Duration",
+            "value": "5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Rescue Beam",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Rescue Beam.png",
+    "wiki": "https://deadlock.wiki/Rescue_Beam",
+    "built_from": [
+      "Healing Rite"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Sprint Speed",
+            "value": "+0.75m/s"
+          },
+          {
+            "label": "Ability Range",
+            "value": "+6%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "60s",
+        "text": "Heals a target allied hero and yourself for a percentage of Max Health. Once while healing, you can Pull the target towards you. Can be self-cast.",
+        "stats": [
+          {
+            "label": "Heal Amount",
+            "value": "20%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "0m/s"
+          },
+          {
+            "label": "Channel Duration",
+            "value": "2.5s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "35m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spirit Resilience",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Spirit Resilience.png",
+    "wiki": "https://deadlock.wiki/Spirit_Resilience",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+30%"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+3"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "When below 50% health, gain additional Spirit Resist.",
+        "stats": [
+          {
+            "label": "Health Threshold",
+            "value": "50%"
+          },
+          {
+            "label": "Spirit Resist at Low Health",
+            "value": "15%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Stamina Mastery",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Stamina Mastery.png",
+    "wiki": "https://deadlock.wiki/Stamina_Mastery",
+    "built_from": [
+      "Extra Stamina"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Stamina",
+            "value": "+2"
+          },
+          {
+            "label": "Stamina Recovery",
+            "value": "+18%"
+          },
+          {
+            "label": "Air Jump/Dash Distance",
+            "value": "+23%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Allows an additional use of Air Jump or Air Dash before landing.",
+        "stats": []
+      }
+    ]
+  },
+  {
+    "name": "Veil Walker",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Veil Walker.png",
+    "wiki": "https://deadlock.wiki/Veil_Walker",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+125"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+6"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "15s",
+        "text": "Walking through a cosmic veil grants you Stealth, Heal and increased Move Speed.",
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "+3.5m/s"
+          },
+          {
+            "label": "Heal",
+            "value": "85",
+            "scaling": "+8 per boon"
+          },
+          {
+            "label": "Invisibility Duration",
+            "value": "8s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Warp Stone",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 3,
+    "souls": 3200,
+    "icon": "icons/Warp Stone.png",
+    "wiki": "https://deadlock.wiki/Warp_Stone",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "16s",
+        "text": "Teleport straight ahead, gaining Bullet Resist.",
+        "stats": [
+          {
+            "label": "Cast Range",
+            "value": "11m"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "+30%"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "6s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cheat Death",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Cheat Death.png",
+    "wiki": "https://deadlock.wiki/Cheat_Death",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+200"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "+15%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "105s",
+        "text": "When you would take lethal damage, instead become temporarily death immune and remove all non-stun debuffs.\nWhile death immune, you deal reduced damage and have reduced healing.",
+        "stats": [
+          {
+            "label": "Death Immunity Duration",
+            "value": "4.5s"
+          },
+          {
+            "label": "Damage Reduction",
+            "value": "-60%"
+          },
+          {
+            "label": "Incoming Healing",
+            "value": "-60%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Colossus",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Colossus.png",
+    "wiki": "https://deadlock.wiki/Colossus",
+    "built_from": [
+      "Extra Health"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Base Health",
+            "value": "+25%"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+15%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "37s",
+        "text": "Grow larger in size, gaining bullet resist, spirit resist, and melee damage.\nNearby enemies suffer from slow and have reduced dash speed.",
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "35%"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "35%"
+          },
+          {
+            "label": "Melee Damage",
+            "value": "+30%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "-24%"
+          },
+          {
+            "label": "Radius",
+            "value": "14m"
+          },
+          {
+            "label": "Duration",
+            "value": "7s"
+          },
+          {
+            "label": "Model Scale",
+            "value": "20%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Divine Barrier",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Divine Barrier.png",
+    "wiki": "https://deadlock.wiki/Divine_Barrier",
+    "built_from": [
+      "Guardian Ward"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Ability Range",
+            "value": "+10%"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+1.5"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "55s",
+        "text": "Remove all non-stun debuffs from the target and provide them with a Barrier and Move Speed.\nCan be self-cast. Cooldown is reduced by half when cast on someone else.",
+        "stats": [
+          {
+            "label": "Barrier",
+            "value": "600"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+2.75m/s"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "6s"
+          },
+          {
+            "label": "Cast Range",
+            "value": "40m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Diviner's Kevlar",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Diviner's Kevlar.png",
+    "wiki": "https://deadlock.wiki/Diviner%27s_Kevlar",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Ability Duration",
+            "value": "+15%"
+          },
+          {
+            "label": "Ultimate Cooldown Reduction",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "40s",
+        "text": "Upon casting an ultimate ability gain a Barrier and temporary Spirit Power.",
+        "stats": [
+          {
+            "label": "Barrier",
+            "value": "1000"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+40"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "20s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Healing Tempo",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Healing Tempo.png",
+    "wiki": "https://deadlock.wiki/Healing_Tempo",
+    "built_from": [
+      "Healing Booster"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Outgoing Healing",
+            "value": "+25%"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "+10%"
+          },
+          {
+            "label": "Health Regen",
+            "value": "+6"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+4"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Applying heal to yourself or an ally grants the target bonus fire rate and bonus move speed.\nDoes not apply on innate Regen or passive Bullet/Spirit Lifesteals.",
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "+35%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+1.25m/s"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "7s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Indomitable",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Indomitable.png",
+    "wiki": "https://deadlock.wiki/Indomitable",
+    "built_from": [
+      "Reactive Barrier"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Resist",
+            "value": "+10%"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "+10%"
+          },
+          {
+            "label": "Out of Combat Regen",
+            "value": "+2"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "55s",
+        "text": "The next Stun, Chain, Immobilize, Sleep, Silence or Fear is automatically cleansed. When this happens, you gain a barrier and all your ability cooldowns get reduced by 20%.",
+        "stats": [
+          {
+            "label": "Barrier",
+            "value": "325",
+            "scaling": "+2 per Spirit Power"
+          },
+          {
+            "label": "Duration",
+            "value": "10s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Infuser",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Infuser.png",
+    "wiki": "https://deadlock.wiki/Infuser",
+    "built_from": [
+      "Spirit Lifesteal"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Lifesteal",
+            "value": "+15%"
+          },
+          {
+            "label": "Spirit Resist",
+            "value": "+10%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+100"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+8"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "30s",
+        "text": "Gain Spirit Lifesteal and Spirit Power.",
+        "stats": [
+          {
+            "label": "Spirit Lifesteal",
+            "value": "+75%"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+30"
+          },
+          {
+            "label": "Duration",
+            "value": "7s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Inhibitor",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Inhibitor.png",
+    "wiki": "https://deadlock.wiki/Inhibitor",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+10%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+150"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Your bullets build up to reduce the target's outgoing damage and apply healing reduction.",
+        "stats": [
+          {
+            "label": "Damage Penalty",
+            "value": "-30%"
+          },
+          {
+            "label": "Incoming Healing",
+            "value": "-40%"
+          },
+          {
+            "label": "Debuff Duration",
+            "value": "5s"
+          },
+          {
+            "label": "Buildup Per Shot",
+            "value": "0.77%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Juggernaut",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Juggernaut.png",
+    "wiki": "https://deadlock.wiki/Juggernaut",
+    "built_from": [
+      "Enduring Speed"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Slow Resist",
+            "value": "+50%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+2.5m/s"
+          },
+          {
+            "label": "Melee Resist",
+            "value": "+25%"
+          },
+          {
+            "label": "Health Regen",
+            "value": "+15"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Enemies that shoot you have their Fire Rate slowed.",
+        "stats": [
+          {
+            "label": "Fire Rate",
+            "value": "-40%"
+          },
+          {
+            "label": "Duration",
+            "value": "4s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Leech",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Leech.png",
+    "wiki": "https://deadlock.wiki/Leech",
+    "built_from": [
+      "Bullet Lifesteal",
+      "Spirit Lifesteal"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Lifesteal",
+            "value": "+30%"
+          },
+          {
+            "label": "Bullet Lifesteal",
+            "value": "+30%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+180"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+12%"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+12"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Phantom Strike",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Phantom Strike.png",
+    "wiki": "https://deadlock.wiki/Phantom_Strike",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+15%"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+8"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "35s",
+        "text": "Teleport to an enemy target and pull them to the ground. Dealing damage, Move speed reduction and Disarm.",
+        "stats": [
+          {
+            "label": "Move Speed",
+            "value": "-40%"
+          },
+          {
+            "label": "Impact Damage",
+            "value": "75",
+            "scaling": "+0.93 per Spirit Power"
+          },
+          {
+            "label": "Cast Range",
+            "value": "25m"
+          },
+          {
+            "label": "Slow Duration",
+            "value": "3s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Plated Armor",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Plated Armor.png",
+    "wiki": "https://deadlock.wiki/Plated_Armor",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bonus Health",
+            "value": "+130"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Gain a chance to either deflect incoming bullets, preventing all weapon damage or prevent all on-hit effects from bullets.",
+        "stats": [
+          {
+            "label": "Deflection Percent",
+            "value": "30%"
+          },
+          {
+            "label": "On-Hit Prevention Percent",
+            "value": "50%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Siphon Bullets",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Siphon Bullets.png",
+    "wiki": "https://deadlock.wiki/Siphon_Bullets",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Weapon Damage",
+            "value": "+15%"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "1.2s",
+        "text": "Your bullets temporarily steal Max HP from enemies. Enemies regain their stolen health when the debuff expires.",
+        "stats": [
+          {
+            "label": "Hero Lifesteal",
+            "value": "2.5%"
+          },
+          {
+            "label": "Steal Duration",
+            "value": "17s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Spellbreaker",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Spellbreaker.png",
+    "wiki": "https://deadlock.wiki/Spellbreaker",
+    "built_from": [
+      "Debuff Reducer"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+18%"
+          },
+          {
+            "label": "Debuff Resist",
+            "value": "+25%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+90"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "9s",
+        "text": "The next instance of high spirit damage you take is significantly reduced.",
+        "stats": [
+          {
+            "label": "Spirit Damage Reduction",
+            "value": "65%"
+          },
+          {
+            "label": "Damage Threshold",
+            "value": "175"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Unstoppable",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Unstoppable.png",
+    "wiki": "https://deadlock.wiki/Unstoppable",
+    "built_from": [
+      "Debuff Reducer"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Debuff Resist",
+            "value": "+25%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+125"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "60s",
+        "text": "Temporarily suppress negative status effects and become immune to Stun, Silence, Sleep, Root, and Disarm.\nCannot be used while Stunned or Slept.",
+        "stats": [
+          {
+            "label": "Duration",
+            "value": "5.5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Vampiric Burst",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Vampiric Burst.png",
+    "wiki": "https://deadlock.wiki/Vampiric_Burst",
+    "built_from": [
+      "Bullet Lifesteal"
+    ],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Bullet Lifesteal",
+            "value": "+15%"
+          },
+          {
+            "label": "Bullet Resist",
+            "value": "+10%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+100"
+          },
+          {
+            "label": "Weapon Damage",
+            "value": "+10%"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "30s",
+        "text": "Grants Lifesteal, Fire Rate, and Ammo. This added Ammo is not limited by your max magazine size.",
+        "stats": [
+          {
+            "label": "Bullet Lifesteal",
+            "value": "75%"
+          },
+          {
+            "label": "Fire Rate",
+            "value": "34%"
+          },
+          {
+            "label": "Ammo",
+            "value": "+75%"
+          },
+          {
+            "label": "Duration",
+            "value": "5s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Witchmail",
+    "category": "Vitality",
+    "set": "Shop",
+    "tier": 4,
+    "souls": 6400,
+    "icon": "icons/Witchmail.png",
+    "wiki": "https://deadlock.wiki/Witchmail",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Spirit Resist",
+            "value": "+22%"
+          },
+          {
+            "label": "Spirit Power",
+            "value": "+14"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "1s",
+        "text": "Taking heavy hits of spirit damage from an enemy reduces a random ability cooldown.",
+        "stats": [
+          {
+            "label": "Cooldown Reduction per Hit",
+            "value": "4s"
+          },
+          {
+            "label": "Damage Threshold",
+            "value": "75"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Celestial Blessing",
+    "category": "Vitality",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Celestial Blessing.png",
+    "wiki": "https://deadlock.wiki/Celestial_Blessing",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Active",
+        "cooldown": "30s",
+        "text": "Applies an extremely powerful cleanse that replenishes your allies globally.",
+        "stats": [
+          {
+            "label": "Heal Amount",
+            "value": "60%"
+          },
+          {
+            "label": "Stamina Recovery",
+            "value": "+100%"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+5m/s"
+          },
+          {
+            "label": "Min. Heal",
+            "value": "400"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "6s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cloak of Opportunity",
+    "category": "Vitality",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Cloak of Opportunity.png",
+    "wiki": "https://deadlock.wiki/Cloak_of_Opportunity",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": "12s",
+        "text": "Block the next debuff that would apply movement lock, Stun, Chained, Immobilize, Sleep, or Fear and become Unstoppable. Also gain a Barrier and bonus move speed",
+        "stats": [
+          {
+            "label": "Barrier",
+            "value": "500"
+          },
+          {
+            "label": "Move Speed",
+            "value": "+3m/s"
+          },
+          {
+            "label": "Unstoppable Duration",
+            "value": "4s"
+          },
+          {
+            "label": "Buff Duration",
+            "value": "6s"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Electric Slippers",
+    "category": "Vitality",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Electric Slippers.png",
+    "wiki": "https://deadlock.wiki/Electric_Slippers",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Stamina",
+            "value": "+2"
+          },
+          {
+            "label": "Slide Distance",
+            "value": "+80%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "0.3s",
+        "text": "When sliding, evade bullets, gain fire rate and deal damage to enemies around you.\nCooldown is per target.",
+        "stats": [
+          {
+            "label": "Damage",
+            "value": "100"
+          },
+          {
+            "label": "Evasion While Sliding",
+            "value": "60"
+          },
+          {
+            "label": "Fire Rate While Sliding",
+            "value": "60%"
+          },
+          {
+            "label": "Radius",
+            "value": "12m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Eternal Gift",
+    "category": "Vitality",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Eternal Gift.png",
+    "wiki": "https://deadlock.wiki/Eternal_Gift",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "Periodically gain a random permanent stat buff.",
+        "stats": [
+          {
+            "label": "Buff Frequency",
+            "value": "2s"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": "165s",
+        "text": "Reduces your next death's respawn timer.",
+        "stats": [
+          {
+            "label": "Respawn Time",
+            "value": "-70%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Nullification Burst",
+    "category": "Vitality",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Nullification Burst.png",
+    "wiki": "https://deadlock.wiki/Nullification_Burst",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Debuff Resist",
+            "value": "+40%"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+300"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": "18s",
+        "text": "Removes any positive buffs and prevents stamina usage and healing effects on enemies.",
+        "stats": [
+          {
+            "label": "Duration",
+            "value": "7s"
+          },
+          {
+            "label": "Damage",
+            "value": "250",
+            "scaling": "+0.465 per Spirit Power"
+          },
+          {
+            "label": "End Radius",
+            "value": "20m"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Seraphim Wings",
+    "category": "Vitality",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Seraphim Wings.png",
+    "wiki": "https://deadlock.wiki/Seraphim_Wings",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Stamina Recovery",
+            "value": "+120%"
+          },
+          {
+            "label": "Gravity Scale",
+            "value": "-70%"
+          },
+          {
+            "label": "Air Control",
+            "value": "+100%"
+          },
+          {
+            "label": "Air Acceleration",
+            "value": "+50%"
+          }
+        ]
+      },
+      {
+        "type": "Passive",
+        "cooldown": null,
+        "text": "When Airborne, You deal more damage and take reduced damage. Allows unlimited Air Dash and Jumping.",
+        "stats": [
+          {
+            "label": "In Air Damage",
+            "value": "+40%"
+          },
+          {
+            "label": "In Air Damage Received",
+            "value": "-40%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Shadow Strike",
+    "category": "Vitality",
+    "set": "Street Brawl",
+    "tier": "Legendary",
+    "souls": null,
+    "icon": "icons/Shadow Strike.png",
+    "wiki": "https://deadlock.wiki/Shadow_Strike",
+    "built_from": [],
+    "sections": [
+      {
+        "type": "Innate",
+        "cooldown": null,
+        "text": null,
+        "stats": [
+          {
+            "label": "Stamina",
+            "value": "+3"
+          },
+          {
+            "label": "Bonus Health",
+            "value": "+350"
+          }
+        ]
+      },
+      {
+        "type": "Active",
+        "cooldown": null,
+        "text": "Go Invisible on Stamina use with no detection range. Doing a melee attack while invisible will cause you to steal bullet and spirit resistance from them and deal damage over time.",
+        "stats": [
+          {
+            "label": "Damage Per Second",
+            "value": "125",
+            "scaling": "+0.4 per Spirit Power"
+          },
+          {
+            "label": "Duration",
+            "value": "3s"
+          },
+          {
+            "label": "Steal Duration",
+            "value": "6s"
+          },
+          {
+            "label": "Resist Stolen",
+            "value": "40%"
+          },
+          {
+            "label": "Fade Time",
+            "value": "0.2s"
+          }
+        ]
+      }
+    ]
+  }
+]
